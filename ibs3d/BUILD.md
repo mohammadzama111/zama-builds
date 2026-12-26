@@ -10,6 +10,15 @@
 - Renderer: gl_compatibility
 - Built: 2026-12-26 with Godot 4.8 stable
 
+## 0.4.0 (newest) - 26 Dec 2026, 12:45 IST
+- File: ibs3d-0.4.0-armv7.apk
+- Version: 0.4.0 (versionCode 22)
+- Size: 38359564 bytes
+- sha256: 8b464929fc18c62c20ae196f8a02b3ce6aa53c88a8dd600b667f68a1b868451d
+- Night visibility pass: sky ambient at night 0.06 -> 0.11, moon light cap 0.32 -> 0.42, street lamp
+  light energy 2.8 -> 4.2 and range 17 m -> 21 m. Daytime values untouched.
+- Verified by render: build/q_n_cityB.png (before) vs build/q_n_cityC.png (after), same camera at 21:00.
+
 Test build, not a release. Install and report whether it runs.
 
 ## 0.2.1 (newer)
@@ -49,7 +58,7 @@ Test build, not a release. Install and report whether it runs.
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
 
-## 0.3.9 (newest)
+## 0.3.9
 
 - File: `ibs3d-0.3.9-armv7.apk`
 - Version: 0.3.9 (versionCode 21)
