@@ -1,3 +1,11 @@
+## 0.4.5 (newest)
+
+- City streets got palms along both pavements of every block (about 150 trees) and shop awnings over the ground floor of the commercial buildings, so a street is no longer a grey road between bare walls.
+- The night-glow window quads are hidden in daylight. They sit a few cm off the wall and do not line up with the windows painted into the facade texture, so in the day they read as black squares stuck on the buildings. Night is unchanged: the same quads still light up.
+- New `_place_model_uniform()` scales trees and poles by height. `_place_model()` scales by footprint, which turned a 0.17 m wide palm into a 30 m tree with a 4 m trunk.
+
+APK: ibs3d-0.4.5-armv7.apk, 38,395,220 bytes, sha256 c6669dbbdcec342f1d8dbd214542ac4809943cdacb0462e32aa581351cfa4958, versionCode 27.
+
 ## 0.4.4 (newest)
 
 - Nature props now use a real palette: the kit's leaf material (0.45, 0.93, 0.87) rendered turquoise and its rock/trunk material (0.95, 0.74, 0.62) rendered salmon. Both are swapped for green and stone before batching, so every palm, bush, grass tuft and boulder on the map changed colour.
