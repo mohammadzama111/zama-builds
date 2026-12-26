@@ -1,3 +1,8 @@
+## 0.4.22 (newest)
+- Bike ke neeche halka contact shadow (ek unshaded patch). Model ke apne sabse neeche wale point se jagah nikali jaati hai, isliye har bike par sahi baithta hai.
+- Raat me street lamps jalne par bhi headlight ka beam road par dikhta hai (verify kiya).
+- versionCode 44, armeabi-v7a, 38,433,338 bytes.
+
 ## 0.4.21 (newest)
 - Din ab 19:00 tak chalta hai (pehle 17:20 par hi raat ho jaati thi). Dopahar ki roshni zyada der, shaam ka rang asli jaisa.
 - Sadak ka rang thoda halka - shadow ab tarmac par dikhti hai (pehle kaale par kaali).
