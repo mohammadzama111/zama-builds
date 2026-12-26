@@ -1,3 +1,17 @@
+## 0.4.24 (newest)
+
+- Item 3, first-person camera. Rider mesh hides in first person; forearms + leather gloves now
+  hang off the bike on the grips, so the view is never empty air. Gloves brown, not black, so they
+  read on dark grips and shadowed road.
+- Three first-person modes retuned: Rider (1.30 m, 0.34 m back), Helmet (1.36 m, 0.28 m back,
+  visor vignette), Handlebar (1.20 m, 0.52 m back, bars fill the lower half).
+- Hands are built for both bike paths: the glb bikes and the 7 parameter-built bikes.
+- New debug harness `scenes/fp.tscn` renders the real in-game camera for any mode.
+- Same as 0.4.23: contact shadow, light pass, rider palette. No phone test yet.
+
+versionCode 46, armeabi-v7a, 38,437,783 bytes
+sha256 e222895a7fd1005ce70667a90767ed9d04b2f1fe55bbe506a024dd687075c2a9
+
 ## 0.4.23 (newest)
 - Contact shadow ab sach me dikhta hai. Pichhla 0.4.22 wala patch render hi nahi ho raha tha: vertex colour ne material ko safed kar diya tha, aur patch model ke AABB se jagah le raha tha jo tree me aane se pehle identity deta hai. Ab teen halke discs (0.38 / 0.20 / 0.09 alpha) fixed 3.5 cm height par - tarmac par bhi bike zameen par baithta dikhta hai.
 - versionCode 45, armeabi-v7a, 38,433,338 bytes.
