@@ -49,7 +49,20 @@ Test build, not a release. Install and report whether it runs.
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
 
-## 0.3.0 (newest)
+## 0.3.1 (newest)
+
+- File: `ibs3d-0.3.1-armv7.apk`
+- Version: 0.3.1 (versionCode 13)
+- Size: 38,342,105 bytes
+- sha256: d11729b98c8d168c86cdbdd58ec6bc558ae93c66d5624553d9ba542a3dbaef56
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes since 0.3.0: zone entry boards - a green highway board on two posts at the start of NH-44
+  ("NH-44 HIGHWAY") and before the ghat ("GHAT MOUNTAINS"), text rendered in 3D. White kilometre
+  stones with black caps along the highway shoulder every 200 m.
+- Not tested on a phone yet.
+
+
+## 0.3.0
 
 - File: `ibs3d-0.3.0-armv7.apk`
 - Version: 0.3.0 (versionCode 12)
