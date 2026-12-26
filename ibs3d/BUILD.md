@@ -1,3 +1,17 @@
+## 0.4.25 (newest)
+
+- First-person hands rebuilt as hands, not blocks: palm on the grip, four two-segment fingers
+  curling over the front of the grip, thumb wrapping the near side, forearm rising from below.
+- Handlebar mode (closest camera): forearms hidden there, they read as dark wedges in the corners
+  and the road is what matters; camera moved back to (0, 1.26, 0.68) so the palms stop filling
+  the frame. Helmet and Rider modes keep the full arm.
+- Rider mesh is hidden in first person (verified: Rider_mesh vis=false); the blue shape at the
+  bottom of the first-person frame is the bike body at the bar/tank group (Steer_mesh), not the helmet.
+- Same as 0.4.24 otherwise. Still no phone test.
+
+versionCode 47, armeabi-v7a, 38,437,783 bytes
+sha256 523b5259d894f628e470789ec95d49820e660b54dd994b36d70297facb367a1e
+
 ## 0.4.24 (newest)
 
 - Item 3, first-person camera. Rider mesh hides in first person; forearms + leather gloves now
