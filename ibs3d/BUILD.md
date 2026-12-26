@@ -1,3 +1,10 @@
+## 0.4.6 (newest)
+
+- Industrial estate detail pass. Every plot was a bare concrete apron with two sheds; each now has a fenced perimeter (posts every 5 m, three rails), a row of shipping containers in five colours (some stacked two high), drum stacks by the sheds, a hedge along the inside of the fence and two yard lamps.
+- All of it is merged into a handful of meshes per plot (fence one mesh, one mesh per container colour, one for drums), so the whole estate costs about seven extra draw calls per plot.
+
+APK: ibs3d-0.4.6-armv7.apk, 38,395,220 bytes, sha256 7e70154956c3cdbf13b99e502f43e686d94c268b42d3592e5023677e7275c523, versionCode 28.
+
 ## 0.4.5 (newest)
 
 - City streets got palms along both pavements of every block (about 150 trees) and shop awnings over the ground floor of the commercial buildings, so a street is no longer a grey road between bare walls.
