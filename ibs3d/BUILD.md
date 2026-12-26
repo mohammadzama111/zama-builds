@@ -49,7 +49,21 @@ Test build, not a release. Install and report whether it runs.
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
 
-## 0.2.8 (newest)
+## 0.2.9 (newest)
+
+- File: `ibs3d-0.2.9-armv7.apk`
+- Version: 0.2.9 (versionCode 11)
+- Size: 38,342,105 bytes
+- sha256: b77f840ddb9759edb156fa5fb8c09571626493b1e2b796c704d6d0d2e9931a09
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes: ghat zone detail. Terrain now has folds instead of being one smooth ramp; its vertex colours
+  are fed to the shader in the right colour space, so the slope is not washed out any more; the road has
+  a solid rock cut face on the uphill side; the delineator posts and the parapet moved to the valley side
+  of the road instead of always the same side.
+- Not tested on a phone yet.
+
+
+## 0.2.8
 
 - File: `ibs3d-0.2.8-armv7.apk`
 - Version: 0.2.8 (versionCode 10)
