@@ -1,3 +1,10 @@
+## 0.4.17 (newest)
+- versionCode 39, armeabi-v7a only, 38,412,136 bytes
+- sha256 `438019a51b8f3810776e478492034a571232ce7380cf9f58b5c7656d6b88a65a`
+- rider look pass: the glb rider's jersey, jeans, gloves and boots were one pale grey mannequin (glb albedo is linear, the hex read about twice as bright). Jacket is now maroon, jeans dark denim, boots and gloves near black, so the rider reads as a person on the bike instead of a grey blob.
+- fallback (non-glb) rider also got shoulder caps, boots, gloves and thicker arms.
+- nothing else changed: no world, traffic or lighting work in this build.
+
 ## 0.4.16 (newest)
 
 - versionCode 38, armeabi-v7a only, debug-signed.
