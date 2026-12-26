@@ -1,3 +1,10 @@
+## 0.4.33 (newest)
+- versionCode 55, armeabi-v7a, 38,483,579 bytes
+- sha256 4003c9c70648e3b247e44516a7e6eae8551b4f0a92d7de98a298d47dfab4fa43
+- village dirt roads (WorldLayout): grass skirt ribbon 2.4 m wider than the road on the ground material, road core sunk to 4 mm, each road staggered 0.7 mm apart so overlapping ribbons stop z-fighting; dirt tone lightened to #9a7a55 so it differs from the lane brown
+- treeline: front rows deep green, back rows cooler blue-green, wider size spread, rows run to z 640 so the last city block is hidden from the village road
+- junction wedge/comb at the chowk: smaller but not gone
+
 ## 0.4.32 (newest)
 - versionCode 54, armeabi-v7a, 38,483,579 bytes
 - sha256 77dd860298bdfa02604f56e4e866c680c0da503c824e89c3b91ff32f6801c8fe
