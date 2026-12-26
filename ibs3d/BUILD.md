@@ -10,7 +10,16 @@
 - Renderer: gl_compatibility
 - Built: 2026-12-26 with Godot 4.8 stable
 
-## 0.4.0 (newest) - 26 Dec 2026, 12:45 IST
+## 0.4.1 (newest) - 26 Dec 2026, 12:52 IST
+- File: ibs3d-0.4.1-armv7.apk
+- Version: 0.4.1 (versionCode 23)
+- Size: 38368478 bytes
+- sha256: 959ac103a545b8fda2925a58d4712becb5f5b6d6627a74f042b12ab526ece6cd
+- 12 lamp posts added in the village (one per house, on the lane side). The street-light pool now
+  reaches them: verified 8 lights on at village lamp positions with the bike parked in the village.
+- Night visibility pass from 0.4.0 is included.
+
+## 0.4.0 - 26 Dec 2026, 12:45 IST
 - File: ibs3d-0.4.0-armv7.apk
 - Version: 0.4.0 (versionCode 22)
 - Size: 38359564 bytes
