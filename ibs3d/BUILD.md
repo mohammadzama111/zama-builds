@@ -1,3 +1,17 @@
+## 0.4.27 (newest)
+
+- Traffic bodies rebuilt: car and truck now have a real cabin with a dark window band on every
+  face, two headlights at the nose corners and red tail lamps at the back.
+- Truck gets its own shape: chassis, tall cargo body behind, cab up front with windscreen.
+- Wheels sit on the road instead of sinking 9 cm into it and into the body.
+- Vehicles no longer spawn on top of each other: overflow cars clear 12 m from the cars already
+  on that road, recycled cars clear 14 m, and the recycle spot is computed from the true arc
+  length of the circuit point instead of an approximation.
+- Follow gap widened from 9 m to 16 m (stop short at 8 m) so a queue at a red light does not
+  pile into the car in front.
+- Headless audit (quality 1, 120 s ride, 16 vehicles): 0 same-road overlaps, min pair gap 7.00 m,
+  0 wrong-side or wrong-direction vehicles in the player's lane, ~9 vehicles within 150 m on average.
+
 ## 0.4.26 (newest)
 
 - Item 4, traffic. The road the player is actually riding now gets the traffic: the nearest circuit
