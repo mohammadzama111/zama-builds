@@ -1,3 +1,9 @@
+## 0.4.35 (newest)
+- versionCode 57, armeabi-v7a, 38,487,675 bytes
+- sha256 0f8f6fb94b4622f8eb4d55d2b4558ee91d289b3aac860835682e4908726525d9
+- dirt roads and every dirt surface now carry a procedural mitti texture (256 px, FastNoiseLite coarse + fine grain, generated in code, no asset, free), so a wide road at a grazing angle reads as ground instead of flat paint
+- worn track band down the middle of each dirt road
+
 ## 0.4.34 (newest)
 - versionCode 56, armeabi-v7a, 38,487,675 bytes
 - sha256 9af31c77be4934fef7f69778c57fd8036cc9b13b8713fd4c0192034e12188d6c
