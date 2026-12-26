@@ -1,3 +1,10 @@
+## 0.4.19 (newest)
+- versionCode 41, armeabi-v7a only, 38,420,328 bytes
+- sha256 `c5b24adc6648ca7241520c87b3a15686da16f1f789d334c5fae1ede9e592227d`
+- seven of the eight bike glbs were broken in game: authored in another frame, so the bike lay on its side with wheels in the air and the rider sprawled next to it. Those files are now rejected by a wheel test (both wheels at the same height, one radius above the road, wheelbase along z) and that bike is built from its parameters instead. Every bike now renders a complete, upright bike with a rider.
+- the rider for glb bikes is now placed from the bike's own geometry (wheel radius, rear wheel, handlebar ends) instead of from the baked rider mesh, and the baked rider is hidden.
+- gully_100 still uses its glb (it passes the wheel test) and looks unchanged.
+
 ## 0.4.18 (newest)
 - versionCode 40, armeabi-v7a only, 38,420,328 bytes
 - sha256 `855e7da912f1435e39292c0dc209f9be0308162e8aff6ee735cdff4cd17526be`
