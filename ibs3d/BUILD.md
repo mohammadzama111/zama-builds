@@ -1,3 +1,15 @@
+## 0.4.14 (newest)
+
+- versionCode 36, armeabi-v7a only, debug-signed.
+- Ghat chevron boards fixed. 0.4.13 put them on the uphill side of each bend, where the rock cut is
+  higher than the road, so each board was buried and only its top edge showed - the white strip
+  lying on the grass that showed up in the check shot. They now stand on the valley side, on the
+  ground at that spot, 4.0 x 1.6 m with three 38 cm chevrons, on two posts.
+- Verified: a daytime shot 28 m up the road from the first bend shows the board standing on its post
+  with the dark chevrons on its face. Close-range shots from 12 m kept timing out in the software
+  renderer, so the board has not been seen from 12 m.
+- Still not verified: how it looks at real rider height, and no build has ever run on a phone.
+
 ## 0.4.13 (newest)
 
 - versionCode 35, armeabi-v7a only, debug-signed.
