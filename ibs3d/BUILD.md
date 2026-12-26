@@ -1,3 +1,7 @@
+## 0.4.39 (newest)
+- versionCode 61, armeabi-v7a, 38,495,867 bytes
+- shop pass 2: pavement texture tiled every 2 m (no more smear), awning rebuilt as a sloped canvas bolted into the wall with support rods and shadow casting, awning colours faded and only 62% of shops get one, pedestrians moved onto the pavement 1.55 m off the wall, 4 shop types by name (open counter / shutter / glass showroom / small stall)
+
 ## 0.4.38 (newest)
 - versionCode 60, armeabi-v7a
 - sha256 ef83f432ca49b66676b10143c9257fbe38abdc508e61eaaa2337c6ba62d5bdc9
