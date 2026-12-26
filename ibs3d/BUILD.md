@@ -49,7 +49,23 @@ Test build, not a release. Install and report whether it runs.
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
 
-## 0.3.7 (newest)
+## 0.3.8 (newest)
+
+- File: `ibs3d-0.3.8-armv7.apk`
+- Version: 0.3.8 (versionCode 20)
+- Size: 38,359,564 bytes
+- sha256: fda98b88a145494d85c2ffb9cc527d389886e0a5ea3b89ab45f36b57d5539366
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes since 0.3.7: the headlight and the LIGHT button now share one state. In 0.3.7 the clock
+  switched the spotlight directly, so pressing LIGHT could be undone on the next frame. Now the clock
+  only suggests: it turns the lamp on between 18:30 and 06:30, and the rider's own toggle overrides it
+  from then on. Checked headless: at 21:00 energy 4.0, rider turns it off and it stays 0, at noon 0.
+- Known gap, not fixed: the night street is still dark because the highway and city lamps are only
+  emissive mesh heads with no light behind them. That is the next piece of work.
+- Not tested on a phone yet.
+
+
+## 0.3.7
 
 - File: `ibs3d-0.3.7-armv7.apk`
 - Version: 0.3.7 (versionCode 19)
