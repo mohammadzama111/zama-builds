@@ -49,7 +49,20 @@ Test build, not a release. Install and report whether it runs.
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
 
-## 0.2.5 (newest)
+## 0.2.6 (newest)
+
+- File: `ibs3d-0.2.6-armv7.apk`
+- Version: 0.2.6 (versionCode 8)
+- Size: 38,333,199 bytes
+- sha256: 84328bf351d7dce160ab3a3b5818143c4f5ddead6c96c98183e2c34cfb0db3cd
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes: handlebar detail - rubber grips, chrome bar ends, brake levers, mirror stalks and mirror
+  heads that turn with the steering. Camera mode 4 ("Handlebar") now sits at the rider's eye line,
+  slightly behind the bars, so the bars and mirrors frame the road instead of one grey slab.
+- Not tested on a phone yet.
+
+
+## 0.2.5
 
 - File: `ibs3d-0.2.5-armv7.apk`
 - Version: 0.2.5 (versionCode 7)
