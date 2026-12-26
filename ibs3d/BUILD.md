@@ -1,3 +1,10 @@
+## 0.4.10 (newest)
+
+- Market stalls moved off the road. They used to sit on a ring 46 m from the city centre, which dropped four of them in the middle of the carriageway - from a rider's seat it looked like an orange stall frame standing in the lane. They now sit on the pavement of a block, opening toward the street.
+- Also re-checked traffic from rider height in the city and on the highway: traffic is present in both. The vehicle meshes are fine - an isolated render of a truck from three angles is solid, so the "hollow truck" I first suspected was this stall all along.
+
+APK: ibs3d-0.4.10-armv7.apk, 38,407,881 bytes, sha256 75b4d205a66194722b2a40ae2457ad2ad63d67a8b896ac779dd7f5ecbb788941, versionCode 32.
+
 ## 0.4.9 (newest)
 
 - Ghat hairpin lamps. The hill road had no light at all, so at night it was a black void. Every bend now has a lamp post on the valley side (95 lamp spots total, the street-light pool only ever lights the nearest 8 to the bike, so no extra cost) plus a warm pool on the tarmac that shows at night only.
