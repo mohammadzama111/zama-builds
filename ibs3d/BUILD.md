@@ -1,3 +1,11 @@
+## 0.4.7 (newest)
+
+- Village ground: every house now has a swept dirt courtyard in front of it and a lane running from that courtyard toward the village centre. Raw grass between the houses made the village read as houses dropped on a lawn.
+- All the courtyards and lanes are one merged mesh with double-sided faces (the lane quads are built from a direction vector, so half of them vanished when culled).
+- Village palms now scale by height instead of footprint, so the trunks are the right thickness.
+
+APK: ibs3d-0.4.7-armv7.apk, 38,399,316 bytes, sha256 6fcb459db64a011bc349763e199b33e7022047f2214d1bfd1c750385de03b740, versionCode 29.
+
 ## 0.4.6 (newest)
 
 - Industrial estate detail pass. Every plot was a bare concrete apron with two sheds; each now has a fenced perimeter (posts every 5 m, three rails), a row of shipping containers in five colours (some stacked two high), drum stacks by the sheds, a hedge along the inside of the fence and two yard lamps.
