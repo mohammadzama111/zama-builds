@@ -1,3 +1,11 @@
+## 0.4.34 (newest)
+- versionCode 56, armeabi-v7a, 38,487,675 bytes
+- sha256 9af31c77be4934fef7f69778c57fd8036cc9b13b8713fd4c0192034e12188d6c
+- dirt roads are now stroked with a mitred ribbon, so the width stays constant through a turn instead of fanning out
+- junction discs (9 m dirt core + 11.6 m grass ring) laid where two dirt roads meet; each arm stops 9 m short of the node so no triangle can fan into the junction
+- dirt roads get their collision body back (0.4.33 skipped it)
+- treeline canopy brought down to 0.40-0.74 of tree height so distant trunks no longer read as plantation columns
+
 ## 0.4.33 (newest)
 - versionCode 55, armeabi-v7a, 38,483,579 bytes
 - sha256 4003c9c70648e3b247e44516a7e6eae8551b4f0a92d7de98a298d47dfab4fa43
