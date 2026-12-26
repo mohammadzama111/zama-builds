@@ -1,3 +1,10 @@
+## 0.4.11 (newest)
+
+- Junction direction boards. The nine signalised crossings had traffic lights and nothing else - no name, no direction. Each approach now has a green board on the footpath (CITY CENTRE, OLD CHOWK, SADAR BAZAR and so on), so there is something to aim at while riding through town.
+- Written but not shipped: hazard boards for the four ring-road corners. No render has shown them yet, so they stay switched off rather than going out unverified.
+
+APK: ibs3d-0.4.11-armv7.apk, 38,407,881 bytes, sha256 81764461230cbe02a84b5e425e1876d7d549b771e060e43908afaeab6a1ebb62, versionCode 33.
+
 ## 0.4.10 (newest)
 
 - Market stalls moved off the road. They used to sit on a ring 46 m from the city centre, which dropped four of them in the middle of the carriageway - from a rider's seat it looked like an orange stall frame standing in the lane. They now sit on the pavement of a block, opening toward the street.
