@@ -1,3 +1,10 @@
+## 0.4.9 (newest)
+
+- Ghat hairpin lamps. The hill road had no light at all, so at night it was a black void. Every bend now has a lamp post on the valley side (95 lamp spots total, the street-light pool only ever lights the nearest 8 to the bike, so no extra cost) plus a warm pool on the tarmac that shows at night only.
+- Two fixes found by rendering: the first placement put the lamps behind the rock cut, so the heads glowed and the road stayed black; and an unshaded pool disc has to be hidden in daylight or it reads as a painted circle.
+
+APK: ibs3d-0.4.9-armv7.apk, 38,403,412 bytes, sha256 5b6dc64c7816aba6f45c1e3c2608f2ad66a02993a73a092d990e9b4881369b77, versionCode 31.
+
 ## 0.4.8 (newest)
 
 - Highway verges. The tarmac ran straight onto grass; now both highways have a gravel shoulder 2.6 m wide, white edge posts every 30 m and a palm/brush tree line set 9-22 m back from the carriageway. One mesh for the shoulders, one for the posts, trees through the batcher.
