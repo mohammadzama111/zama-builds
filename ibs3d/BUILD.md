@@ -49,7 +49,19 @@ Test build, not a release. Install and report whether it runs.
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
 
-## 0.3.4 (newest)
+## 0.3.5 (newest)
+
+- File: `ibs3d-0.3.5-armv7.apk`
+- Version: 0.3.5 (versionCode 17)
+- Size: 38,355,107 bytes
+- sha256: 40a9d892484a6a1e4a7e6cdf7e81a808aee7996a5e7a4b48f58dd1e8a60c686b
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes since 0.3.4: a "REST STOP" board on the verge just before the rest area at z=1150, so the
+  stop is visible from the road instead of being a bare canopy in a field.
+- Not tested on a phone yet.
+
+
+## 0.3.4
 
 - File: `ibs3d-0.3.4-armv7.apk`
 - Version: 0.3.4 (versionCode 16)
