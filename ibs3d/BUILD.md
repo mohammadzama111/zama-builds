@@ -49,7 +49,20 @@ Test build, not a release. Install and report whether it runs.
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
 
-## 0.2.7 (newest)
+## 0.2.8 (newest)
+
+- File: `ibs3d-0.2.8-armv7.apk`
+- Version: 0.2.8 (versionCode 10)
+- Size: 38,337,652 bytes
+- sha256: d70bc9ceae1c8fd1f6aa8a9c3a204fac3ad85746006854311235748d4474bcbb
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes: mountain terrain is now drawn from both sides, so the ghat zone can no longer disappear when
+  looked at from above.
+- Known open issue: the ghat still looks flat from the bike at eye level. Being worked on.
+- Not tested on a phone yet.
+
+
+## 0.2.7
 
 - File: `ibs3d-0.2.7-armv7.apk`
 - Version: 0.2.7 (versionCode 9)
