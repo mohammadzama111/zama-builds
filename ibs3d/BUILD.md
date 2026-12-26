@@ -49,7 +49,20 @@ Test build, not a release. Install and report whether it runs.
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
 
-## 0.3.6 (newest)
+## 0.3.7 (newest)
+
+- File: `ibs3d-0.3.7-armv7.apk`
+- Version: 0.3.7 (versionCode 19)
+- Size: 38,355,107 bytes
+- sha256: c3328eae405309b857582264f0c7c7c34fdf32c7ecf608cc2b217a42353154e6
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes since 0.3.6: the bike has a headlight. It was built into the model but its light energy was
+  set to 0 and nothing ever switched it on, so riding after dark was blind. It now comes on between
+  18:30 and 06:30 game time and is off in daylight.
+- Not tested on a phone yet.
+
+
+## 0.3.6
 
 - File: `ibs3d-0.3.6-armv7.apk`
 - Version: 0.3.6 (versionCode 18)
