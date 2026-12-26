@@ -1,3 +1,10 @@
+## 0.4.12 (newest)
+
+- Hazard boards on the four ring-road corners. The ring turns 90 degrees at each corner and at night the outside of the turn was a black edge with grass beyond it. Three white boards with black bars now stand on the outside of each corner, facing the approach. Verified in a render from the corner approach before enabling them.
+- Renders of the far corners need a smaller window (--resolution 640x360); at 1280x720 the software renderer did not finish in 70 s and I mistook that for a code hang.
+
+APK: ibs3d-0.4.12-armv7.apk, 38,407,881 bytes, sha256 6326b717ee8d003349628892887b1f2b1dbd9c57abd1d977f970905928204efa, versionCode 34.
+
 ## 0.4.11 (newest)
 
 - Junction direction boards. The nine signalised crossings had traffic lights and nothing else - no name, no direction. Each approach now has a green board on the footpath (CITY CENTRE, OLD CHOWK, SADAR BAZAR and so on), so there is something to aim at while riding through town.
