@@ -1,3 +1,8 @@
+## 0.4.20 (newest)
+- Rider clothing colour now picks itself from the bike paint: dark bike -> lighter rider, bright bike -> dark rider. Cheetah's rider no longer blends into the red fairing, Sultan's rider no longer vanishes on the black bike.
+- Rider sits down on the seat (hip height fixed) instead of hovering above it.
+- versionCode 42, armeabi-v7a, 38,420,328 bytes.
+
 ## 0.4.19 (newest)
 - versionCode 41, armeabi-v7a only, 38,420,328 bytes
 - sha256 `c5b24adc6648ca7241520c87b3a15686da16f1f789d334c5fae1ede9e592227d`
