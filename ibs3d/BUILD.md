@@ -1,3 +1,10 @@
+## 0.4.18 (newest)
+- versionCode 40, armeabi-v7a only, 38,420,328 bytes
+- sha256 `855e7da912f1435e39292c0dc209f9be0308162e8aff6ee735cdff4cd17526be`
+- rider posture: the glb rider is one baked mesh with straight elbows and knees, so it read as a coloured mannequin. This build builds a posed rider instead: knees bent about 95 deg with the boots on the pegs, elbows bent with the gloves on the grips, torso leaning forward. Joint anchors are measured off the glb rider itself (boot soles, hands, helmet top), so the pose sits on the bike instead of floating.
+- safety gate: if a glb's anchors do not measure up, that bike keeps its original rider. Only gully_100 passes the gate today, so only gully_100 changes in this build.
+- nothing else changed: no world, traffic or lighting work.
+
 ## 0.4.17 (newest)
 - versionCode 39, armeabi-v7a only, 38,412,136 bytes
 - sha256 `438019a51b8f3810776e478492034a571232ce7380cf9f58b5c7656d6b88a65a`
