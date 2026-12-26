@@ -1,3 +1,12 @@
+## 0.4.30 (newest)
+
+- versionCode 52, armeabi-v7a, 38,479,483 bytes
+- village ground: 210 irregular grass/dirt blobs with vertex-colour blend (no straight patch edges), patch tones strengthened
+- kacchi lanes: brown core with a 1.1 m grass-coloured skirt and variable width 1.25-2.1 m, so the edge fades into grass instead of a hard line
+- lane quads given explicit up normals and per-lane height offsets: removed the saw-tooth z-fighting where lanes cross
+- compound wall: sunk 0.28 m into the ground (base y 0.72, height 1.68), road side split into two halves meeting posts at the gate, so the wall closes and its base sits in the soil
+- north ridge (two spans, 26-32 m) across the top of the village with the road gap kept: hides the city blocks that used to show over the tree belt
+
 ## 0.4.29 (newest)
 
 Village (Rampur) ground and village cues, per the owner's order:
