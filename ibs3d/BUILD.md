@@ -49,7 +49,20 @@ Test build, not a release. Install and report whether it runs.
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
 
-## 0.3.1 (newest)
+## 0.3.2 (newest)
+
+- File: `ibs3d-0.3.2-armv7.apk`
+- Version: 0.3.2 (versionCode 14)
+- Size: 38,346,201 bytes
+- sha256: cb8af6220b3011d11e16d020a24cf10c57ac14bf149be31de0064db174441079
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes since 0.3.1: two bus shelters on the highways (northbound at z=640, southbound at z=-560) -
+  three walls, roof, bench, concrete apron and a lit "BUS STOP" fascia sign, open side facing the road.
+  Green "INDUSTRIAL ESTATE" entry board where the spur leaves the ring road at x=420, z=180.
+- Not tested on a phone yet.
+
+
+## 0.3.1
 
 - File: `ibs3d-0.3.1-armv7.apk`
 - Version: 0.3.1 (versionCode 13)
