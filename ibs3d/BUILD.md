@@ -49,7 +49,21 @@ Test build, not a release. Install and report whether it runs.
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
 
-## 0.3.2 (newest)
+## 0.3.3 (newest)
+
+- File: `ibs3d-0.3.3-armv7.apk`
+- Version: 0.3.3 (versionCode 15)
+- Size: 38,350,654 bytes
+- sha256: 9903d3b6f62ddb6e4c68759a6ddf6d7a62e303b9698863d4f92f77ebc703f362
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes since 0.3.2: engine force curve fixed. The old formula cut power as speed rose, so the
+  Gully 100 topped out at 68.5 km/h against its own 92 km/h spec. Measured on flat asphalt, same
+  build: 0-30 now 1.88 s, 0-60 6.10 s, top 91.0 km/h (was 0-60 9.90 s, top 68.5). Braking from
+  80 km/h: 2.30 s, 25.8 m. Nitro now actually applies: 0-60 2.30 s, top 96.6 km/h.
+- Not tested on a phone yet.
+
+
+## 0.3.2
 
 - File: `ibs3d-0.3.2-armv7.apk`
 - Version: 0.3.2 (versionCode 14)
