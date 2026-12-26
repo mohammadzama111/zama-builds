@@ -25,3 +25,14 @@ Test build, not a release. Install and report whether it runs.
   the pond, village dirt yards and lane, no tree in front of the spawn camera, no dark disc in the
   sky (second light's sky disc removed).
 - Not tested on a phone yet.
+
+## 0.2.2 (newest)
+
+- File: `ibs3d-0.2.2-armv7.apk`
+- Version: 0.2.2 (versionCode 4)
+- Size: 38,329,103 bytes (smaller: build screenshots and docs are now excluded from the export)
+- sha256: ea1e72040e5bc462c956ab94967a2194540d2867efd439b19b7cbde5dedeaad4
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes: traffic now spawns on the roads ahead of the player so the street is not empty at the
+  start; sky disc from the second light removed; no tree in front of the village spawn.
+- Not tested on a phone yet.
