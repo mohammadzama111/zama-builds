@@ -1,3 +1,9 @@
+## 0.4.8 (newest)
+
+- Highway verges. The tarmac ran straight onto grass; now both highways have a gravel shoulder 2.6 m wide, white edge posts every 30 m and a palm/brush tree line set 9-22 m back from the carriageway. One mesh for the shoulders, one for the posts, trees through the batcher.
+
+APK: ibs3d-0.4.8-armv7.apk, 38,399,316 bytes, sha256 96d6d463dd1bd480823313a568cfb409dfbcb4283de3773f432a26dbd21cc45e, versionCode 30.
+
 ## 0.4.7 (newest)
 
 - Village ground: every house now has a swept dirt courtyard in front of it and a lane running from that courtyard toward the village centre. Raw grass between the houses made the village read as houses dropped on a lawn.
