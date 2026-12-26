@@ -48,3 +48,14 @@ Test build, not a release. Install and report whether it runs.
   so the village reads as a village instead of empty fields; the village trees no longer sit in
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
+
+## 0.2.4 (newest)
+
+- File: `ibs3d-0.2.4-armv7.apk`
+- Version: 0.2.4 (versionCode 6)
+- Size: 38,329,103 bytes
+- sha256: 35f2f369c2b4de2ac19f364bf37edd007d0add3377633c6a785b000de42604c3
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes: camera mode 4 ("Handlebar") no longer sits inside the front bodywork - it now sits just
+  above the bars and looks slightly down, so the handlebar stays in frame.
+- Not tested on a phone yet.
