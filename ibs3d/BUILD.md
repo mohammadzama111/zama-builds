@@ -1,3 +1,11 @@
+## 0.4.21 (newest)
+- Din ab 19:00 tak chalta hai (pehle 17:20 par hi raat ho jaati thi). Dopahar ki roshni zyada der, shaam ka rang asli jaisa.
+- Sadak ka rang thoda halka - shadow ab tarmac par dikhti hai (pehle kaale par kaali).
+- Sheher ke har street lamp ke neeche raat ko roshni ka pool (ek hi draw call me saare pools).
+- Bike ki headlight ab lamp ki asli height par hai aur thoda neeche aim karti hai (pehle zameen se hi shuru ho rahi thi).
+- Raat ko 8 ke bajaye 6 street lights jalte hain, taaki headlight ka beam renderer ki light limit me phanse nahi.
+- versionCode 43, armeabi-v7a, 38,433,338 bytes.
+
 ## 0.4.20 (newest)
 - Rider clothing colour now picks itself from the bike paint: dark bike -> lighter rider, bright bike -> dark rider. Cheetah's rider no longer blends into the red fairing, Sultan's rider no longer vanishes on the black bike.
 - Rider sits down on the seat (hip height fixed) instead of hovering above it.
