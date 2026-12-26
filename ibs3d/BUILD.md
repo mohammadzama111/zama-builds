@@ -49,7 +49,26 @@ Test build, not a release. Install and report whether it runs.
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
 
-## 0.3.8 (newest)
+## 0.3.9 (newest)
+
+- File: `ibs3d-0.3.9-armv7.apk`
+- Version: 0.3.9 (versionCode 21)
+- Size: 38,359,564 bytes
+- sha256: 75494cbbb85e1540b3064bd25b130a08c92c4c87e7b9cfa34686435a6e60cf21
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes since 0.3.8: the street lamps actually light the street at night. Every lamp post recorded
+  its head position while the world was built; at night a small pool of 8 lights (fewer on the Low
+  preset) is moved to the lamps nearest the bike every 0.4 s, so the cost stays flat instead of one
+  light per post. Lights are off in daylight.
+- Verified with a fixed-camera night A/B (`build/q_nightA.png` before, `build/q_nightC.png` after):
+  walls, verges and the kerb beside the nearest lamps are lit warm.
+- Caveat: not measured on a phone, so the frame cost of 8 dynamic lights is unconfirmed on a 3 GB
+  device. If the phone test shows stutter at night, the number to drop is the cap in
+  `world.gd::_build_street_lights`.
+- Not tested on a phone yet.
+
+
+## 0.3.8
 
 - File: `ibs3d-0.3.8-armv7.apk`
 - Version: 0.3.8 (versionCode 20)
