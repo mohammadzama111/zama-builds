@@ -10,7 +10,16 @@
 - Renderer: gl_compatibility
 - Built: 2026-12-26 with Godot 4.8 stable
 
-## 0.4.2 (newest) - 26 Dec 2026, 14:12 IST
+## 0.4.3 (newest) - 26 Dec 2026, 15:03 IST
+- File: ibs3d-0.4.3-armv7.apk
+- Version: 0.4.3 (versionCode 25)
+- Size: 38377753 bytes
+- sha256: 5d10418051981d42464b0a65970c46d35aa23d43af7d6ccffa8ab68f938d52ad
+- Lit windows at night: real window quads on every building face (about a third left dark), unlit by
+  day and glowing warm after dark; the walls swap to a darker night tile at the same time.
+  Verified by render at 21:00 (build/q_win_night4.png) and by day (q_win_day4.png), same buildings.
+
+## 0.4.2 - 26 Dec 2026, 14:12 IST
 - File: ibs3d-0.4.2-armv7.apk
 - Version: 0.4.2 (versionCode 24)
 - Size: 38373296 bytes
