@@ -1,3 +1,14 @@
+## 0.4.16 (newest)
+
+- versionCode 38, armeabi-v7a only, debug-signed.
+- City street furniture: a bus shelter on every third city block, on the pavement edge facing the
+  road, and a bin at two corners of every block. The pavements were empty before, so a street read
+  as a road between blocks.
+- Chevron boards are off-white now (#d9d7cf) instead of pure white, which was glaring in daylight.
+- Verified: a street-level shot down a city road shows the shelters standing on the pavement on both
+  sides. Verified: the chevron board shot still shows the three black chevrons on the lighter board.
+- Not verified: the bins are 0.5 m and do not read at that distance, and no build has run on a phone.
+
 ## 0.4.15 (newest)
 
 - versionCode 37, armeabi-v7a only, debug-signed.
