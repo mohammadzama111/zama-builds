@@ -49,7 +49,21 @@ Test build, not a release. Install and report whether it runs.
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
 
-## 0.2.6 (newest)
+## 0.2.7 (newest)
+
+- File: `ibs3d-0.2.7-armv7.apk`
+- Version: 0.2.7 (versionCode 9)
+- Size: 38,333,556 bytes
+- sha256: 041f29f99980498e391b16991ddb462ebeb8b72592b3c0a3e9fc8cec8bdd31ad
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes: mountain terrain faces were wound the wrong way round and disappeared when looked at from
+  above. Fixed, so the ghat zone now has ground, slope and roadside posts instead of a flat empty plane.
+- Known open issue: the mountain view from the bike still looks flat; the road corridor and the coarse
+  terrain grid still fight each other. Being worked on.
+- Not tested on a phone yet.
+
+
+## 0.2.6
 
 - File: `ibs3d-0.2.6-armv7.apk`
 - Version: 0.2.6 (versionCode 8)
