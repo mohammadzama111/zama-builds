@@ -49,7 +49,21 @@ Test build, not a release. Install and report whether it runs.
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
 
-## 0.3.3 (newest)
+## 0.3.4 (newest)
+
+- File: `ibs3d-0.3.4-armv7.apk`
+- Version: 0.3.4 (versionCode 16)
+- Size: 38,355,107 bytes
+- sha256: 3c27a545ac2fe9a9eb3a282bb1fe584e7ff882e97e47b255fdf4298506da3289
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes since 0.3.3: a crash now kicks the camera. Before, the only shake was the steady
+  speed-based jitter, so hitting a wall looked like nothing happened. Measured with a real crash in a
+  headless harness: camera jitter 0.0059 m at rest, 0.212 m right after the hit, decaying back within
+  about half a second. Respects the Camera shake slider (set it to 0 and there is no impact kick).
+- Not tested on a phone yet.
+
+
+## 0.3.3
 
 - File: `ibs3d-0.3.3-armv7.apk`
 - Version: 0.3.3 (versionCode 15)
