@@ -1,3 +1,9 @@
+## 0.4.36 (newest)
+- versionCode 58, armeabi-v7a
+- sha256 7774b89696c2ab9f175f31546161fb8445e4a0dd365f6b9a2e446aaeb63d84ea
+- every flat ground triangle now carries world-space UVs, and the village lane materials use the procedural mitti texture, so the lanes and the wide road surfaces show the same grain instead of one flat texel
+- probe renders confirm the big brown shapes near the chowk are the "Village Lanes" road from WorldLayout (6.5 m wide closed loop) seen along its length, not stray slabs
+
 ## 0.4.35 (newest)
 - versionCode 57, armeabi-v7a, 38,487,675 bytes
 - sha256 0f8f6fb94b4622f8eb4d55d2b4558ee91d289b3aac860835682e4908726525d9
