@@ -1,3 +1,9 @@
+## 0.4.37 (newest)
+- versionCode 59, armeabi-v7a
+- sha256 0cde52ba91f3a724d5109f595ca285d0024d3305e118ba54a98f5b6f26946d57
+- the village "Village Lanes" dirt loop is now 3.2 m wide instead of 6.5 m, and its grass skirt scales with the road (1.4 m each side instead of 2.4 m), so it reads as a lane instead of a brown slab
+- probe renders with the loop forced to 12 m confirm the wide brown shapes near the chowk are this road and nothing else
+
 ## 0.4.36 (newest)
 - versionCode 58, armeabi-v7a
 - sha256 7774b89696c2ab9f175f31546161fb8445e4a0dd365f6b9a2e446aaeb63d84ea
