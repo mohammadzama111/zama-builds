@@ -49,7 +49,20 @@ Test build, not a release. Install and report whether it runs.
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
 
-## 0.2.9 (newest)
+## 0.3.0 (newest)
+
+- File: `ibs3d-0.3.0-armv7.apk`
+- Version: 0.3.0 (versionCode 12)
+- Size: 38,342,105 bytes
+- sha256: a2c2eb81f51409af2ca467f86ef2778a31a526d280d7fea642fb837e09d393b2
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes since 0.2.9: the ghat/valley side of the mountain road now has rocks and scrub spilling
+  down the slope (rock_largeA/C, rock_smallA, plant_bushLarge) instead of bare terrain; the fog
+  haze colour is a deeper blue-grey, so distant ridges separate from the sky instead of going white.
+- Not tested on a phone yet.
+
+
+## 0.2.9
 
 - File: `ibs3d-0.2.9-armv7.apk`
 - Version: 0.2.9 (versionCode 11)
