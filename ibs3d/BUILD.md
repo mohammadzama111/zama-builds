@@ -36,3 +36,15 @@ Test build, not a release. Install and report whether it runs.
 - Changes: traffic now spawns on the roads ahead of the player so the street is not empty at the
   start; sky disc from the second light removed; no tree in front of the village spawn.
 - Not tested on a phone yet.
+
+## 0.2.3 (newest)
+
+- File: `ibs3d-0.2.3-armv7.apk`
+- Version: 0.2.3 (versionCode 5)
+- Size: 38,329,103 bytes
+- sha256: 31acc193f9280080622a5b7e9b0a1a7243a572c953fc0df5c60bf94042aad298
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes: village houses pulled into a ring 26-72 m around the spawn (24 houses, smaller scale)
+  so the village reads as a village instead of empty fields; the village trees no longer sit in
+  the spawn's forward view; only the biggest mesh of a building takes the facade texture.
+- Not tested on a phone yet.
