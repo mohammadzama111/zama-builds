@@ -10,7 +10,17 @@
 - Renderer: gl_compatibility
 - Built: 2026-12-26 with Godot 4.8 stable
 
-## 0.4.1 (newest) - 26 Dec 2026, 12:52 IST
+## 0.4.2 (newest) - 26 Dec 2026, 14:12 IST
+- File: ibs3d-0.4.2-armv7.apk
+- Version: 0.4.2 (versionCode 24)
+- Size: 38373296 bytes
+- sha256: e81719e693d91f366e943ff8f9dbe882008d174dbfc39951996f640032d6c081
+- Camera mode 3 (Helmet) no longer shows an empty view: it keeps the Rider cockpit framing
+  (bars + both mirrors in the lower frame), tightens the fov by 5 degrees and adds a soft visor
+  vignette drawn under the HUD. Verified by render: build/q_helm2.png (Rider) vs q_helm3e.png
+  (Helmet), same bike, same spot.
+
+## 0.4.1 - 26 Dec 2026, 12:52 IST
 - File: ibs3d-0.4.1-armv7.apk
 - Version: 0.4.1 (versionCode 23)
 - Size: 38368478 bytes
