@@ -1,3 +1,11 @@
+## 0.4.28 (newest)
+
+- HUD left column rebuilt as one container: minimap, then the clock/weather/zone panel, then the
+  fuel/condition/nitro panel, with a fixed 12 px gap. Measured at 960x540, 1280x720 and 1920x1080:
+  minimap y 18..194, info panel 206..321, bars panel 333..488 - no overlap at any size.
+- Info and bars sit on dark rounded panels now, so the text stays readable over sky and road.
+- Minimap disc centred on the left edge of its box so it lines up with the panels below.
+
 ## 0.4.27 (newest)
 
 - Traffic bodies rebuilt: car and truck now have a real cabin with a dark window band on every
