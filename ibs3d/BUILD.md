@@ -1,3 +1,7 @@
+## 0.4.23 (newest)
+- Contact shadow ab sach me dikhta hai. Pichhla 0.4.22 wala patch render hi nahi ho raha tha: vertex colour ne material ko safed kar diya tha, aur patch model ke AABB se jagah le raha tha jo tree me aane se pehle identity deta hai. Ab teen halke discs (0.38 / 0.20 / 0.09 alpha) fixed 3.5 cm height par - tarmac par bhi bike zameen par baithta dikhta hai.
+- versionCode 45, armeabi-v7a, 38,433,338 bytes.
+
 ## 0.4.22 (newest)
 - Bike ke neeche halka contact shadow (ek unshaded patch). Model ke apne sabse neeche wale point se jagah nikali jaati hai, isliye har bike par sahi baithta hai.
 - Raat me street lamps jalne par bhi headlight ka beam road par dikhta hai (verify kiya).
