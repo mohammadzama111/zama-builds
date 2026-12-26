@@ -1,3 +1,11 @@
+## 0.4.38 (newest)
+- versionCode 60, armeabi-v7a
+- sha256 ef83f432ca49b66676b10143c9257fbe38abdc508e61eaaa2337c6ba62d5bdc9
+- city ground floor: buildings now line the block edge that faces the city centre, so every street has a shop wall instead of one plaza with a block floating in the middle
+- each shop gets a whitewashed frame with a mullioned window and a door, a painted sign board with the shop's name (34 labels), and a striped canvas awning
+- 208 parked two-wheelers along the kerb (built from boxes, since the ride models carry a rider)
+- block pavement uses a worn concrete texture and closes the grass sliver that ran along the kerb
+
 ## 0.4.37 (newest)
 - versionCode 59, armeabi-v7a
 - sha256 0cde52ba91f3a724d5109f595ca285d0024d3305e118ba54a98f5b6f26946d57
