@@ -1,3 +1,22 @@
+## 0.4.26 (newest)
+
+- Item 4, traffic. The road the player is actually riding now gets the traffic: the nearest circuit
+  is filled first, from 14 m out to 130 m, then the other roads take the leftovers. Before this,
+  spawn points were spread over all 28 circuits and the street ahead was usually empty.
+- Both lanes are filled, alternating, and the minimum gap is counted inside a lane only. Cars in
+  the opposite lane are 7 m sideways away and that is exactly what the chase camera can see
+  beside the rider; the queue straight ahead sits behind his back.
+- Recycled cars come back on the player's own road, about 110 m ahead, instead of a random
+  circuit anywhere in the city.
+- Bug fixed while doing this: a recycle that could not find a point ahead used to drop the car at
+  a random point, often beyond the recycle distance again, so its meshes were rebuilt every frame
+  until the game crawled. It now leaves the car alone.
+- Quality 1 (the 3 GB phone default) traffic 10 -> 14, peds 12 -> 14.
+- Same as 0.4.25 otherwise. Still no phone test.
+
+versionCode 48, armeabi-v7a, 38,441,879 bytes
+sha256 05e337cf77c948b4bccae10d60e125d4648cadd7480975187e7cb1d93b5a9fe7
+
 ## 0.4.25 (newest)
 
 - First-person hands rebuilt as hands, not blocks: palm on the grip, four two-segment fingers
