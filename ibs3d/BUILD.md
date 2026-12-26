@@ -1,3 +1,13 @@
+## 0.4.32 (newest)
+- versionCode 54, armeabi-v7a, 38,483,579 bytes
+- sha256 77dd860298bdfa02604f56e4e866c680c0da503c824e89c3b91ff32f6801c8fe
+- village lanes: deep kacchi-mitti brown (#8a6a4a), two wheel ruts, darker rim, grass fade band; neighbouring lanes use two dirt tones
+- dirt roads lifted 2 cm off the ground plane (the comb of stripes along every road edge was z-fighting with the ground)
+- dirt road colour matched to the lane brown (the dark floating slabs near the chowk were these roads)
+- aangan pads: hard 7 cm boxes replaced by round packed-earth patches that fade into grass
+- pale 33 m ridge mesh deleted; four dense rows of broadleaf trees (275 trees, 2 draw calls) now stand between the village and the city
+- sun raised to 54 deg, shadow opacity 0.68 (long hard shadows read as dark slabs)
+
 ## 0.4.31 (newest)
 - versionCode 53, armeabi-v7a, 38,483,579 bytes
 - sha256 397185081020d372b0e5507be927e606df144fb281410f3f37ed1008b91cf44d
