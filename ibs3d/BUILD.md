@@ -1,3 +1,12 @@
+## 0.4.4 (newest)
+
+- Nature props now use a real palette: the kit's leaf material (0.45, 0.93, 0.87) rendered turquoise and its rock/trunk material (0.95, 0.74, 0.62) rendered salmon. Both are swapped for green and stone before batching, so every palm, bush, grass tuft and boulder on the map changed colour.
+- Four of the five scatter tree paths and both ghat pine paths named assets that do not exist in the kit, so they were silently skipped. They now point at assets that exist (four palm variants, boulders, brush), and a missing model now raises a warning instead of vanishing.
+- Ghat slope: grass tufts and brush along both shoulders of the mountain road, boulders uphill. The mountain terrain colour ramp was pushed higher so the road at ~118 m runs through scrub and earth instead of bare grey.
+- Village square has trees again (its tree path was also missing).
+
+APK: ibs3d-0.4.4-armv7.apk, 38,391,124 bytes, sha256 d59fdb995cbba6b04f319ec09259d9fc3e1d1f012eb3c3fa10c1448da80afe1b, versionCode 26.
+
 # Indian Bike Simulator 3D - test builds
 
 - File: ibs3d-0.2.0-armv7.apk
