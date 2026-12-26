@@ -1,3 +1,14 @@
+## 0.4.15 (newest)
+
+- versionCode 37, armeabi-v7a only, debug-signed.
+- Ghat chevron boards now show real chevrons: three black V marks per board, each pointing the way
+  the road turns at that bend (the sign of the turn is computed per bend, so a right-hander does not
+  get a left arrow). 0.4.14 drew the two bars of each mark crossing at the centre, which produced
+  X marks instead of chevrons.
+- Verified: a rider-height shot 5.5 m in front of the first bend board, at 480x270, shows three
+  black chevrons on the white board, pointing right, and the road does turn right there.
+- Not verified: the other 17 boards were not each rendered, and no build has ever run on a phone.
+
 ## 0.4.14 (newest)
 
 - versionCode 36, armeabi-v7a only, debug-signed.
