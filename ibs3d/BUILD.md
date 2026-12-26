@@ -49,7 +49,20 @@ Test build, not a release. Install and report whether it runs.
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
 
-## 0.2.4 (newest)
+## 0.2.5 (newest)
+
+- File: `ibs3d-0.2.5-armv7.apk`
+- Version: 0.2.5 (versionCode 7)
+- Size: 38,329,103 bytes
+- sha256: ea38b21ed60a55d7fb7f4558063e731a77f9a0361eef910094d6489703a1978d
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes: city, ring and industrial roads now have a raised concrete footpath along both edges
+  (17 cm kerb face + 1.5 m walkable strip), so the road no longer just ends in flat asphalt. City
+  blocks also got a raised plinth strip around each block.
+- Not tested on a phone yet.
+
+
+## 0.2.4
 
 - File: `ibs3d-0.2.4-armv7.apk`
 - Version: 0.2.4 (versionCode 6)
