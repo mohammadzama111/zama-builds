@@ -1,3 +1,20 @@
+## 0.4.29 (newest)
+
+Village (Rampur) ground and village cues, per the owner's order:
+- Lane network: every house pad now joins its two nearest neighbours and the central chowk, so the
+  village has a jaal of packed-earth lanes instead of one stub per house. Chowk is a packed-earth
+  circle where they meet.
+- Ground itself: 420 small rotated patches in six low-contrast greens break the single flat lawn;
+  fields got a soil base under the crop rows.
+- Electricity: 18 concrete poles along the lanes with crossarms and three sagging wires per span
+  (four segments each), plus a tree belt across the north edge.
+- Compound walls: 1.5 m mud walls with a real gate opening, two gate posts, on all four sides.
+- Skyline: a 33 m earth ridge with two tree rows between the village and the city.
+- Harness: fp.gd now prints HUDRECT lines for the HUD column when IBS_HUD=1.
+
+Still open: buildings at the village's north-east (x ~ -520, z ~ 80) still show above the tree
+belt from inside the village. Not fixed, not claimed fixed.
+
 ## 0.4.28 (newest)
 
 - HUD left column rebuilt as one container: minimap, then the clock/weather/zone panel, then the
