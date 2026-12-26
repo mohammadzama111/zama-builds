@@ -1,3 +1,11 @@
+## 0.4.13 (newest)
+
+- versionCode 35, armeabi-v7a only, debug-signed.
+- Ghat: white chevron boards on the outside of all 18 hairpin bends, so the bends have a daytime
+  marker. Until now the ghat only had lamps at the bends, and a lamp is invisible in daylight.
+- Verified: 18 boards placed (build log), boards render in a daytime shot of the first bend.
+- Not verified: the black chevron bars at rider height, and the phone has never run any build.
+
 ## 0.4.12 (newest)
 
 - Hazard boards on the four ring-road corners. The ring turns 90 degrees at each corner and at night the outside of the turn was a black edge with grass beyond it. Three white boards with black bars now stand on the outside of each corner, facing the approach. Verified in a render from the corner approach before enabling them.
