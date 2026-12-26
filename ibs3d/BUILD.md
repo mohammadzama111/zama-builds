@@ -1,3 +1,11 @@
+## 0.4.31 (newest)
+- versionCode 53, armeabi-v7a, 38,483,579 bytes
+- sha256 397185081020d372b0e5507be927e606df144fb281410f3f37ed1008b91cf44d
+- village lanes: outer band is now the same textured grass material + world UVs as the ground, mid band narrowed - lane edges fade into grass instead of reading as a green/black stripe
+- chowk bands lifted 12 mm off the lane ends (rim dashes gone)
+- north ridge: finer heightfield (9 m step) and stronger crest variation
+- compound wall: 0.62 m thick, sunk base, plinth + coping, gate halves meet the posts
+
 ## 0.4.30 (newest)
 
 - versionCode 52, armeabi-v7a, 38,479,483 bytes
