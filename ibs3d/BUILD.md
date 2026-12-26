@@ -49,7 +49,26 @@ Test build, not a release. Install and report whether it runs.
   the spawn's forward view; only the biggest mesh of a building takes the facade texture.
 - Not tested on a phone yet.
 
-## 0.3.5 (newest)
+## 0.3.6 (newest)
+
+- File: `ibs3d-0.3.6-armv7.apk`
+- Version: 0.3.6 (versionCode 18)
+- Size: 38,355,107 bytes
+- sha256: fbc782ba0596c86a46f0274978018d7fabb71bddedea4f1ec08fcd5ff3ff0128
+- ABI: armeabi-v7a only, signed (debug keystore), gl_compatibility
+- Changes since 0.3.5: two things.
+  1. The village gate was standing 90 m off the village road, so nobody ever drove through it. It now
+     sits on the road at (-548, 0, 182.6), turned to span the carriageway, with a "RAMPUR VILLAGE"
+     name board on the lintel.
+  2. Every surface colour we build ourselves (roads, kerbs, footpaths, concrete, rock, markings) was
+     being fed to the material as an sRGB value where the engine reads linear, so they rendered about
+     twice as bright - the village road was coming out pure white. Colours are now converted, so roads
+     read as proper asphalt and concrete. Buildings and grass are unaffected (they use their own
+     textures/materials).
+- Not tested on a phone yet.
+
+
+## 0.3.5
 
 - File: `ibs3d-0.3.5-armv7.apk`
 - Version: 0.3.5 (versionCode 17)
