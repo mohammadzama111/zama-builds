@@ -1,9 +1,9 @@
 ## 0.4.66 (newest)
 - Every box in the game was drawn inside-out: MeshBuilder.box() wound all six faces anticlockwise, so Godot culled the outside and showed the inner surface with a flipped normal. Fixed once in box() (quad_out); proved with a one-box six-face test scene before and after.
-- What the player saw because of it: a big light grey panel on the traffic car's cabin, taillights and other small boxes showing through the body. Both gone now; the car's back reads as a closed boot with two red lights and a centred rear window.
-- Taillights now sit 3 cm proud of the rear panel (the corrected body had started hiding them).
-- Rear panel is full width plus 1 mm a side, so the 1 cm step on the body's edge is gone and no side faces are coplanar.
-- 66 tests pass. armeabi-v7a only, 35603965 B, sha256 8d869a07225475b744f7e4499eb242ccfbcf1dc502c7976348d0383020cf70e8
+- What the player saw because of it: a big light grey panel on the traffic car's cabin, and small boxes (taillights) showing through the body. Both gone; the car's back reads as a closed boot with two red lights and a centred rear window.
+- Taillights now sit 3 cm proud of the rear panel; rear panel is full width plus 1 mm a side (the 1 cm step on the body edge is gone).
+- 66 tests pass. armeabi-v7a only, 35,385,039 B, versionCode 88, signed with the same debug key as 0.4.64/0.4.65.
+- Gradle build (assembleStandardRelease). vs 0.4.65: single classes.dex instead of 13, v2 signature only (no v1 META-INF), engine .so stripped (67,388,228 vs 73,542,396 B). Same game content: mesh_builder.gdc 7,124 B md5 efcfc28b... (0.4.65: 6,981 B 533b7e58...), traffic_vehicle.gdc 10,826 B md5 1c001ef5... (0.4.65: 9,333 B ef1be500...).
 
 ## 0.4.65
 - Traffic car body rebuilt: three-box shape (bonnet, cabin, boot) instead of one slab with a box on top.
