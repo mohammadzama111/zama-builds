@@ -943,3 +943,15 @@ Test build, not a release. Install and report whether it runs.
 - Changes: camera mode 4 ("Handlebar") no longer sits inside the front bodywork - it now sits just
   above the bars and looks slightly down, so the handlebar stays in frame.
 - Not tested on a phone yet.
+
+## 0.4.75 (vc98) - 27 Dec 2026
+- APK: 34,179,185 B, sha256 0d2ec30e242fec67f6448823d6f90df5f6838d882abc193d8529f9c99e759002
+- Web zip: 17,399,028 B, sha256 b4d536ca43149a5565f7ed39d259005eecaee89957636d4b243720b83ee05a12
+- New in this build: car door shut lines, building corner pilasters + panel joints + per-building
+  concrete tone, wheel rims (rim face + 5 spokes + hub), and a pinned world seed so the city layout
+  is the same every launch (seed 20261222 - the layout differs once from older builds, then stays).
+- Cost note: draws 677 (655 target se 22 upar, jaan-boojh kar, rims ke liye). Primitives 790,243.
+- Payload: 260 files, 28 gdc, 0 dev/test scenes (dev scenes and scripts/tools are excluded from the
+  export filter). Only world, garage, boot and main_menu scenes are packaged.
+- versionCode 98 (97 was built but never shipped), versionName 0.4.75, package
+  com.zamastudio.indianbikesimulator3d, armv7 only, signed v2+v3.
