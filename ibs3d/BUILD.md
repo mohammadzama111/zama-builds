@@ -1,6 +1,6 @@
 ## 0.4.67 (newest)
 - Same game code as 0.4.66: MeshBuilder.box() winding fixed (every box was drawn inside-out), car cabin clean, taillights back, rear panel step gone.
-- Built with the gradle pipeline: v1 + v2 signing (META-INF/CERT.SF + CERT.RSA), armeabi-v7a only, versionCode 89, 35,444,246 B.
+- Built with the gradle pipeline: v1 + v2 signing (META-INF/CERT.SF + CERT.RSA), armeabi-v7a only, versionCode 89, 35,448,347 B, signed v2 + v3 (same profile as 0.4.64).
 - vs 0.4.64/0.4.65 packaging: single classes.dex instead of 13 (AGP 8 native multidex), engine .so 67,388,228 B instead of 73,542,396 (the template's lib is already stripped; 0.4.64 shipped it unstripped - same 4.8.stable.official engine either way).
 - 66 tests pass. Not tested on a phone.
 
