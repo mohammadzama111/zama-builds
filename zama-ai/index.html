@@ -86,7 +86,7 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
   </section>
 
   <section class="pane" id="pane-image" hidden>
-    <div class="note"><b>Free image, koi key nahi.</b> Prompt likho, image banao, download karo. 768x768.</div>
+    <div class="note"><b>Free image, koi key nahi.</b> Prompt likho, image banao, download karo. 768x768. Free server par image ki limit tight hai - "quota khatam" aaye to 20-45 second baad dobara.</div>
     <div class="imgs" id="imgList"></div>
   </section>
 </main>
@@ -309,10 +309,25 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
     var box = $("imgList");
     var el = document.createElement("div");
     el.className = "imgbox";
-    el.innerHTML = '<img alt="" src="' + url + '"><a download="zama-ai.png" href="' + url + '" target="_blank" rel="noopener">Download</a>';
+    el.innerHTML = '<p class="small"><span class="spin"></span> image ban rahi hai…</p>';
     box.insertBefore(el, box.firstChild);
-    var img = el.querySelector("img");
-    img.onerror = function(){ el.innerHTML = '<p class="small">Image nahi bani - prompt badal kar dobara try karo.</p>'; };
+    // 200 ke saath bhi "free limit reached" wali placeholder image aati hai, is liye pehle status dekho
+    fetch(url).then(function(r){
+      if (!r.ok){
+        var ra = r.headers.get("retry-after");
+        var why = r.status === 402 ? "free image quota khatam" : ("HTTP " + r.status);
+        throw new Error(why + (ra ? " - " + ra + " second baad dobara" : " - thodi der baad dobara"));
+      }
+      return r.blob();
+    }).then(function(b){
+      if (!b || b.type.indexOf("image") !== 0) throw new Error("server ne image nahi bheji");
+      var obj = URL.createObjectURL(b);
+      el.innerHTML = '<img alt="" src="' + obj + '"><a download="zama-ai.png" href="' + obj + '">Download</a>';
+    }).catch(function(e){
+      el.innerHTML = '<p class="small">Image nahi bani: ' + esc(e.message) + '</p><button class="vote" data-again-img="1">Dobara</button>';
+      var b = el.querySelector("[data-again-img]");
+      if (b) b.onclick = function(){ el.remove(); makeImage(prompt); };
+    });
   }
 
   /* ---------- send ---------- */
