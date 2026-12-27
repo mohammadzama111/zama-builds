@@ -81,7 +81,7 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
   </section>
 
   <section class="pane" id="pane-classic" hidden>
-    <div class="note"><b>Ek prompt, teen tarah ke jawab.</b> Teeno ek hi free model se aate hain, par teen alag instruction se: chhota, sikhane wala, aur step-by-step. Jo best lage usko vote karo.</div>
+    <div class="note"><b>Ek prompt, teen tarah ke jawab.</b> Free server hai, is liye teen jawab 20-40 second me aate hain (ek ke baad ek). Teeno ek hi free model se aate hain, par teen alag instruction se: chhota, sikhane wala, aur step-by-step. Jo best lage usko vote karo.</div>
     <div class="cards" id="classicCards"></div>
   </section>
 
@@ -214,7 +214,7 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
 
   // free server kabhi busy hota hai (429/503) - do baar intezaar karke phir try
   function ask(messages){
-    var waits = [0, 2500, 6000];
+    var waits = [0, 3000, 8000, 15000];
     function attempt(i){
       return askOnce(messages).catch(function(e){
         var retryable = (e.status === 429 || e.status === 503 || e.status === 502 || /khaali/.test(e.message));
@@ -256,13 +256,16 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
     var box = $("classicCards");
     box.innerHTML = STYLES.map(function(s){
       var o = outs && outs[s.id];
-      var body = !o ? '<span class="spin"></span>' : (o.err ? '<span style="color:var(--warn)">' + esc(o.err) + "</span>" : esc(o.text));
+      var body = !o ? '<span class="spin"></span> <span class="small">free server ka jawab aane ka intezaar…</span>' : (o.err ? '<span style="color:var(--warn)">' + esc(o.err) + '</span> <button class="vote" data-again="' + s.id + '">Dobara</button>' : md(o.text));
       var meta = o && !o.err ? (o.ms/1000).toFixed(1) + "s" : "";
       var voted = state.votes[s.id] === prompt ? "true" : "false";
       return '<div class="card"><h3>' + s.name + "<em>" + meta + "</em></h3>" +
         '<div class="out">' + body + "</div>" +
         '<button class="vote" data-vote="' + s.id + '" data-on="' + voted + '">' + (voted === "true" ? "✓ Best" : "Best") + "</button></div>";
     }).join("");
+    box.querySelectorAll("[data-again]").forEach(function(b){
+      b.onclick = function(){ retryOne(b.getAttribute("data-again"), prompt, outs); };
+    });
     box.querySelectorAll("[data-vote]").forEach(function(b){
       b.onclick = function(){
         state.votes[b.getAttribute("data-vote")] = prompt;
@@ -271,6 +274,14 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
       };
     });
   }
+  function retryOne(id, prompt, outs){
+    var s = STYLES.filter(function(x){ return x.id === id; })[0];
+    delete outs[id]; renderClassic(prompt, outs);
+    ask([{role:"system", content:s.sys}, {role:"user", content:prompt}]).then(function(o){ outs[id] = o; })
+      .catch(function(e){ outs[id] = {err:"nahi chala: " + e.message}; })
+      .then(function(){ renderClassic(prompt, outs); });
+  }
+
   function runClassic(prompt){
     var outs = {};
     renderClassic(prompt, outs);
@@ -285,7 +296,7 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
         outs[s.id] = {err:"nahi chala: " + e.message};
       }).then(function(){
         renderClassic(prompt, outs);
-        setTimeout(next, 900);
+        setTimeout(next, 2500);
       });
     }
     next();
