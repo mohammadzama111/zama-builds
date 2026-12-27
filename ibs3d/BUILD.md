@@ -1,3 +1,7 @@
+## 0.4.59 (newest)
+- Hoarding night contrast: the backlit face is now the brand colour lightened 8% (was 30%) and the name is warm cream, so the board stays lit without washing out. Text vs panel contrast 1.59 -> 2.24, panel still 2.09x brighter than the wall behind.
+- APK 38,537,369 B, armeabi-v7a only, versionCode 81.
+
 ## 0.4.58 (newest)
 - Hoarding text: every name is measured against its own rendered width and fitted so at least 8% of the panel stays empty on each side (widest name RATHORE STEEL = 5.50 m of the 5.88 m allowed). Centred on the panel, not on the block.
 - Brand block now reads: light neutral panel body with a proud, centred brand colour block on top.
