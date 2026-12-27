@@ -1,3 +1,7 @@
+## 0.4.40 (newest)
+- versionCode 62, armeabi-v7a, 38,504,212 bytes
+- shop pass 3: pavement repeat 5.5 m with per-block random UV offset + mirrored repeat + anisotropic filtering (checkerboard gone, grain crisp), blocking bus shelter moved to the far pavement edge, market stalls off, parked bikes rebuilt with eight-sided wheels and a side-stand lean (no more crates), awning stripes and hem, rolling shutters re-ribbed horizontally so a steel shop never reads as glass, night-light pool capped at 4-5 by quality preset, headless regression runner fixed (40 checks)
+
 ## 0.4.39 (newest)
 - versionCode 61, armeabi-v7a, 38,495,867 bytes
 - shop pass 2: pavement texture tiled every 2 m (no more smear), awning rebuilt as a sloped canvas bolted into the wall with support rods and shadow casting, awning colours faded and only 62% of shops get one, pedestrians moved onto the pavement 1.55 m off the wall, 4 shop types by name (open counter / shutter / glass showroom / small stall)
