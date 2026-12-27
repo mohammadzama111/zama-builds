@@ -1,3 +1,14 @@
+## 0.4.51 (newest)
+
+versionCode 73 | armv7 only | 38,525,081 bytes | sha256 97e2d48fdb582f60b62c12fb28d0cec1f81dbbfa319aced00a1094328cc58c1f
+world_builder.gdc 121,415 B md5 e9e5f005237e925bc3837e53cb7a94a7
+
+- Footpath: the speck layer and the damp patches are GONE. They sat on the noise grid at even spacing and read
+  as a pattern, not as dirt. What is left is broad tonal variation plus very light grit; the slab joints carry
+  the scale. Tile scale unchanged (1 repeat / 5.5 m) on the owner's instruction.
+- Pavement base albedo #a6a6a3 -> #8f8f8a: concrete with dust is darker than fresh asphalt, and the footpath was
+  reading brighter than the road.
+
 ## 0.4.50 (newest)
 
 versionCode 72 | armv7 only | 38,525,081 bytes | sha256 45fa768ba93ff061675b375642f9027644f93a6c7964fbb967c1982c1da73f55
