@@ -1,3 +1,9 @@
+## 0.4.58 (newest)
+- Hoarding text: every name is measured against its own rendered width and fitted so at least 8% of the panel stays empty on each side (widest name RATHORE STEEL = 5.50 m of the 5.88 m allowed). Centred on the panel, not on the block.
+- Brand block now reads: light neutral panel body with a proud, centred brand colour block on top.
+- Night: panel is its own light source. Panel patch 157.4 vs the wall behind 46.7; only 4.2% of the frame is brighter (lamp bulbs and lit windows).
+- APK 38,537,369 B, armeabi-v7a only, versionCode 80.
+
 ## 0.4.57 (newest)
 - Hoardings rebuilt to the parent's three notes: 3 m legs with the panel bottom at 3 m (eye height), a brand colour block with the name filling about 65% of the panel width plus a tagline under it, and a real backlit face (own emissive quad) with a soft warm spill on the wall behind.
 - APK 38,537,369 B, armeabi-v7a only, versionCode 79.
