@@ -1,3 +1,8 @@
+## 0.4.54 (newest)
+- City hoardings: 36 kerb-side billboards (9 x 4.4 m panel, 7 m legs) with big readable names, backlit at night.
+- Kept from 0.4.53: shop board glow (3x2 vertex-colour gradient), awning overlap proven identical.
+- APK 38,529,177 B, armeabi-v7a only, versionCode 76.
+
 ## 0.4.53 (newest)
 
 versionCode 75 | armv7 only | 38,529,177 bytes | sha256 0cb065643c364b78c0323b6bf401edf6fd9e2cf0b356bb6e73d5c5b34ae62542
