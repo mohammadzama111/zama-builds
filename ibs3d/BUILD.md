@@ -1,3 +1,11 @@
+## 0.4.65 (newest)
+- Traffic car body rebuilt: three-box shape (bonnet, cabin, boot) instead of one slab with a box on top.
+- Cabin has two side panes per side with a body-colour pillar, separate windscreen and rear glass, and the roof is the cabin's own top (no plate hanging over the windscreen).
+- Real wheel arches: the lower body is built in three pieces, so each wheel sits in an opening with a dark cavity behind it, one wheel per axle from the side.
+- Boot closed: rear panel runs from the sill to the lid, boot lid seam added, rear window added.
+- Wheels have a hubcap disc (no more black donut), headlights sit in the nose face, taillights on the tail face, door seams and mirrors added.
+- 66 tests pass. armeabi-v7a only.
+
 ## 0.4.64 (newest)
 
 - versionCode 86, armeabi-v7a only, 38,583,167 B, sha256 19a851c796bfc5515bf6287b6ebf8bb8fe7c4aa19cc2dd62ea50f6352c41301b
