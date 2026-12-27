@@ -1,4 +1,11 @@
-## 0.4.65 (newest)
+## 0.4.66 (newest)
+- Every box in the game was drawn inside-out: MeshBuilder.box() wound all six faces anticlockwise, so Godot culled the outside and showed the inner surface with a flipped normal. Fixed once in box() (quad_out); proved with a one-box six-face test scene before and after.
+- What the player saw because of it: a big light grey panel on the traffic car's cabin, taillights and other small boxes showing through the body. Both gone now; the car's back reads as a closed boot with two red lights and a centred rear window.
+- Taillights now sit 3 cm proud of the rear panel (the corrected body had started hiding them).
+- Rear panel is full width plus 1 mm a side, so the 1 cm step on the body's edge is gone and no side faces are coplanar.
+- 66 tests pass. armeabi-v7a only, 35603965 B, sha256 8d869a07225475b744f7e4499eb242ccfbcf1dc502c7976348d0383020cf70e8
+
+## 0.4.65
 - Traffic car body rebuilt: three-box shape (bonnet, cabin, boot) instead of one slab with a box on top.
 - Cabin has two side panes per side with a body-colour pillar, separate windscreen and rear glass, and the roof is the cabin's own top (no plate hanging over the windscreen).
 - Real wheel arches: the lower body is built in three pieces, so each wheel sits in an opening with a dark cavity behind it, one wheel per axle from the side.
