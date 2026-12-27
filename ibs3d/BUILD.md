@@ -1,4 +1,16 @@
-## 0.4.70 (newest)
+## 0.4.71 (newest)
+- Traffic geometry cut: the car's shading grid was far too dense for a vehicle seen at 8 m. One car
+  went from 28,392 to 10,632 vertices (bumpers 3,552 -> 480, body 22,272 -> 7,584); the silhouette,
+  the chamfer edge and the round arches are untouched, only the interior grid is lighter.
+- Whole-world cost: 1,413,937 -> 1,320,507 primitives per frame (-6.6%, 93,430 triangles).
+  Draw calls stay at 783-788: fewer vertices does not change them, traffic is 96 of those calls.
+- Look check at 8 m and at every other angle: pixel diff 0.09-0.36% of the frame, no banding, no
+  broken edges.
+- versionCode 93, armeabi-v7a only, 35,499,497 B, sha256 e9a5107ec7b1722723a512d86478885f43cd831ed671da07f7fe658f70f96aa7
+- gdc: traffic_vehicle 13,374 77c7fee4... (0.4.70 had 13,368 9e745cd6...), traffic_manager unchanged
+  at 11,431 44cdc693... - that file was not touched this round.
+
+## 0.4.70
 - FIXED: traffic cars changed colour every time they were recycled, and every recycle stacked 7 more
   MeshInstance3D on the car and never removed the old ones. setup() now rebuilds the meshes only when
   the kind changes; a car keeps its paint for its whole life. Measured: 20 recycles -> same paint,
