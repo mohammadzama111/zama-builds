@@ -1,4 +1,21 @@
-## 0.4.72 (newest)
+## 0.4.73 (newest)
+- Prop batching kept and made reproducible: batches are keyed on the mesh plus a material signature
+  (texture content hash, colour, metallic, roughness, emission) instead of object identity, because
+  instance ids are reused and made the batch count differ between runs. Props 429 -> 235 draw calls;
+  whole frame 783 -> 731.
+- World determinism: after the key change the world builds with the same node counts every run
+  (MultiMesh 314, MeshInstance 120, PropBatch 213, identical across runs).
+- REVERTED: vegetation distance culling. It worked (783 -> 667 draw calls, 1,320,507 -> 759,661
+  primitives) but it made the node count vary between runs (1621 vs 1664), so the build stopped being
+  reproducible. A deterministic split has to come first; a reproducible world is worth more than the
+  saving.
+- Still not pixel-reproducible: two runs of identical code differ by 12-15% of the frame even with the
+  clock frozen, so the remaining variance is inside the build (positions, not counts) and is the next
+  thing to isolate before any look-sensitive work.
+- versionCode 95, armeabi-v7a only, 35,517,509 B, sha256 8d347fed23b5020c47ec0d98a4854e764031db9e53bea78161dbcd6b17926417
+- gdc: instance_batcher 6,561 7b4aed6a..., world_builder 147,822 9fe4d9e5..., world 14,213 2efede52...
+
+## 0.4.72
 - STEP A of the graphics plan, part 1: props batching. Static props used to make one batch per
   (mesh + material object), and the kit builds a fresh material per instance, so the map carried 429
   prop draw calls for 1,003 objects. Batches are now keyed on the mesh plus a material signature
