@@ -1,3 +1,18 @@
+## 0.4.52 (newest)
+
+versionCode 74 | armv7 only | 38,525,081 bytes | sha256 358f6273dc57f88f6e5a22985eef58401edfda6c3f788fb836d684815f3e0e36
+world_builder.gdc 121,271 B md5 9c7f1354a8d54dddebf013b394ecfe6b
+
+- SHOP BOARDS FINALLY LIGHT AT NIGHT. Root cause: the backlit quad was emitted at `zf - side * 0.12`, i.e.
+  inside the building behind the painted board (the name label sits at `zf + side * 0.12`, which is the
+  street face). A magenta probe had found zero magenta pixels anywhere in the frame, which is what pointed
+  at the position rather than the material. Quad moved to the street face and made two-sided.
+- The glow is tinted with the board's own paint lifted towards white, so the bazaar keeps red/yellow/blue
+  boards at night instead of one cream colour.
+- Board spill enabled: three nested quads on the wall under the board, street side, with the vertex alpha
+  now used as albedo (it was ignored before, which is why the old attempt read as one hard beige block).
+- Day render checked: no glow, no spill in daylight (night-only toggles still work).
+
 ## 0.4.51 (newest)
 
 versionCode 73 | armv7 only | 38,525,081 bytes | sha256 97e2d48fdb582f60b62c12fb28d0cec1f81dbbfa319aced00a1094328cc58c1f
