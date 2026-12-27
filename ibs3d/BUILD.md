@@ -1,3 +1,13 @@
+## 0.4.50 (newest)
+
+versionCode 72 | armv7 only | 38,525,081 bytes | sha256 45fa768ba93ff061675b375642f9027644f93a6c7964fbb967c1982c1da73f55
+world_builder.gdc 121,260 B md5 848c06f5cc7556376297fc24cccf38cb
+
+- Footpath texture: the damp patches covered about a third of the concrete at 0.22 strength and read as small
+  heaps of dirt at gameplay distance. They are now rare (threshold 0.34 -> 0.58) and half as strong (0.10), and
+  the speck/grit layers are softer (0.06/0.07 -> 0.03/0.05). Measured on the same camera: crop_pave_before vs
+  crop_pave_after. The effect is subtle; the tile scale itself is unchanged (1 repeat / 5.5 m).
+
 ## 0.4.49 (newest)
 
 versionCode 71 | armv7 only | 38,525,081 bytes | sha256 89b38ae8b79f3e2f80545ebc7ffe6643ba67cfa0d062277c11cf39fc68b43373
