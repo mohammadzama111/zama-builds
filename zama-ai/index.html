@@ -86,7 +86,8 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
   </section>
 
   <section class="pane" id="pane-image" hidden>
-    <div class="note"><b>Free image, koi key nahi.</b> Prompt likho, image banao, download karo. 768x768. Free server par image ki limit tight hai - "quota khatam" aaye to 20-45 second baad dobara.</div>
+    <div class="note"><b>Free image, koi key nahi.</b> Prompt likho, image banao (768x768), download karo. <b>Free image: 45 second me ek.</b></div>
+    <div class="note" id="coolNote" hidden></div>
     <div class="imgs" id="imgList"></div>
   </section>
 </main>
@@ -163,6 +164,8 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
       $("pane-" + n).hidden = (n !== t);
     });
     $("inp").placeholder = t === "image" ? "Image ka prompt likho…" : (t === "classic" ? "Ek prompt - teen jawab…" : "Kuch bhi poocho…");
+    $("sendBtn").disabled = (t === "image" && Date.now() < imgReadyAt);
+    if (t === "image" && imgReadyAt) tickCooldown();
   }
   ["chat","classic","image"].forEach(function(n){ $("tab-" + n).onclick = function(){ setTab(n); }; });
   setTab(state.tab);
@@ -323,6 +326,29 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
   }
 
   /* ---------- image ---------- */
+  var COOLDOWN = 45;                 // free tier: 1 image per 45 s
+  var imgReadyAt = 0, coolTimer = null;
+
+  function tickCooldown(){
+    var left = Math.ceil((imgReadyAt - Date.now()) / 1000);
+    var note = $("coolNote");
+    if (left > 0){
+      note.hidden = false;
+      note.innerHTML = "Agla image <b>" + left + " s</b> baad banega. (Free tier: 45 second me ek image)";
+      $("sendBtn").disabled = (state.tab === "image");
+    } else {
+      note.hidden = true;
+      if (state.tab === "image") $("sendBtn").disabled = false;
+      if (coolTimer){ clearInterval(coolTimer); coolTimer = null; }
+    }
+  }
+  function startCooldown(seconds){
+    imgReadyAt = Date.now() + seconds * 1000;
+    if (coolTimer) clearInterval(coolTimer);
+    tickCooldown();
+    coolTimer = setInterval(tickCooldown, 1000);
+  }
+
   function makeImage(prompt){
     var seed = Math.floor(Math.random() * 1e6);
     var url = IMG + encodeURIComponent(prompt) + "?width=768&height=768&nologo=true&seed=" + seed;
@@ -334,15 +360,18 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
     // 200 ke saath bhi "free limit reached" wali placeholder image aati hai, is liye pehle status dekho
     fetch(url).then(function(r){
       if (!r.ok){
-        var ra = r.headers.get("retry-after");
-        var why = r.status === 402 ? "free image quota khatam" : ("HTTP " + r.status);
-        throw new Error(why + (ra ? " - " + ra + " second baad dobara" : " - thodi der baad dobara"));
+        var ra = parseInt(r.headers.get("retry-after") || "45", 10);
+        if (isNaN(ra) || ra <= 0) ra = 45;
+        startCooldown(ra);
+        var e2 = new Error(r.status === 402 ? ("quota - agla image " + ra + " s baad") : ("HTTP " + r.status + " - " + ra + " s baad dobara"));
+        e2.status = r.status; throw e2;
       }
       return r.blob();
     }).then(function(b){
       if (!b || b.type.indexOf("image") !== 0) throw new Error("server ne image nahi bheji");
       var obj = URL.createObjectURL(b);
       el.innerHTML = '<img alt="" src="' + obj + '"><a download="zama-ai.png" href="' + obj + '">Download</a>';
+      startCooldown(COOLDOWN);
     }).catch(function(e){
       el.innerHTML = '<p class="small">Image nahi bani: ' + esc(e.message) + '</p><button class="vote" data-again-img="1">Dobara</button>';
       var b = el.querySelector("[data-again-img]");
@@ -354,6 +383,7 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
   $("sendBtn").onclick = function(){
     var t = $("inp").value.trim();
     if (!t || state.busy) return;
+    if (state.tab === "image" && Date.now() < imgReadyAt){ tickCooldown(); return; }
     $("inp").value = "";
     if (state.tab === "image"){ makeImage(t); return; }
     if (state.tab === "classic"){ runClassic(t); return; }
