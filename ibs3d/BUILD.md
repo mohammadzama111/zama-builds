@@ -1,3 +1,8 @@
+## 0.4.56 (newest)
+- Night lamp pool decals switched on: soft radial fade, warm (1.0, 0.72, 0.42), additive, no hard edge. Same frame with and without: point under the lamp 1.365 -> 2.158 while the frame average stayed 61.18 -> 61.54, so the same light is redistributed into pools instead of washing the road.
+- Lamp energy 9.75 -> 8.0 because the decal now carries the pool.
+- APK 38,533,273 B, armeabi-v7a only, versionCode 78.
+
 ## 0.4.55 (newest)
 - Night street lamps: colour warmed to (1.0, 0.72, 0.42) and energy 6.5 -> 9.75. Measured on the same frame: warmth (r-b) under the lamp 0.161 -> 0.293, 10.9 m away 0.042 -> 0.125, frame mean 45.76 -> 48.02.
 - APK 38,533,273 B, armeabi-v7a only, versionCode 77.
