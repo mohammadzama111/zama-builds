@@ -196,6 +196,26 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
 
   function sleep(ms){ return new Promise(function(r){ setTimeout(r, ms); }); }
 
+  // Free server ek saath do request par 503 deta hai. Isliye sab requests ek line me,
+  // aur do requests ke beech kam se kam MIN_GAP.
+  var MIN_GAP = 6000, q = [], qRunning = false, lastReq = 0;
+  function enqueue(fn){
+    return new Promise(function(res, rej){
+      q.push({fn:fn, res:res, rej:rej});
+      pump();
+    });
+  }
+  function pump(){
+    if (qRunning || !q.length) return;
+    qRunning = true;
+    var wait = Math.max(0, MIN_GAP - (Date.now() - lastReq));
+    setTimeout(function(){
+      var job = q.shift();
+      lastReq = Date.now();
+      job.fn().then(job.res, job.rej).then(function(){ qRunning = false; pump(); });
+    }, wait);
+  }
+
   function askOnce(messages){
     var t0 = Date.now();
     return fetch(API, {
@@ -214,9 +234,9 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
 
   // free server kabhi busy hota hai (429/503) - do baar intezaar karke phir try
   function ask(messages){
-    var waits = [0, 3000, 8000, 15000];
+    var waits = [0, 5000, 12000, 25000];
     function attempt(i){
-      return askOnce(messages).catch(function(e){
+      return enqueue(function(){ return askOnce(messages); }).catch(function(e){
         var retryable = (e.status === 429 || e.status === 503 || e.status === 502 || /khaali/.test(e.message));
         if (!retryable || i >= waits.length - 1) {
           if (e.status === 503) e.message = "server busy (503) - thodi der baad dobara";
@@ -296,7 +316,7 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
         outs[s.id] = {err:"nahi chala: " + e.message};
       }).then(function(){
         renderClassic(prompt, outs);
-        setTimeout(next, 2500);
+        setTimeout(next, 500);
       });
     }
     next();
