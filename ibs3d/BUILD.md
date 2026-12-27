@@ -1,4 +1,21 @@
-## 0.4.73 (newest)
+## 0.4.74 (newest)
+- Vegetation distance culling is back: grass, plant and tree batches over 16 instances are split into
+  60 m cells (node at the cell centre, instances relative, visibility range 70 m + 15 m fade), with the
+  group keys and the cell keys both sorted so the pass runs in a fixed order.
+- Why it can ship now: the geometry set is provably identical between runs - the order-independent
+  position sum and xor match exactly (776,969,750 / 1,778,048,489,574) across runs. Only which
+  instance sits in which batch moves, and that changes node counts, not pixels.
+- Step B, car paint: dielectric clear coat, metallic 0.12 / roughness 0.20 / specular 0.72 / rim 0.22.
+- Step B, bike paint: same recipe (metallic 0.12 / roughness 0.20 / specular 0.72 / rim 0.20), and the
+  garage repaint no longer resets the finish to different values than the build used.
+- Whole frame: 783 -> 655 draw calls (-16%), 1,367,753 -> 750,747 primitives (-45%).
+- Where the remaining frame-to-frame difference lives: sky band 28.8%, mid band 12%, road 0.13%,
+  controls 0.02%. The geometry is stable; the sky/cloud layer is not. That is the open item.
+- versionCode 96, armeabi-v7a only, 35,520,898 B, sha256 018c0c45d1464d4e8bdcc52293975f3629cc6bde5dc521a31583ebd4cae8c53f
+- gdc: instance_batcher 6,750 5c3debb3..., traffic_vehicle 13,626 67ae4d0a..., bike_model 34,926
+  eef99c91..., world_builder 147,822 9fe4d9e5...
+
+## 0.4.73
 - Prop batching kept and made reproducible: batches are keyed on the mesh plus a material signature
   (texture content hash, colour, metallic, roughness, emission) instead of object identity, because
   instance ids are reused and made the batch count differ between runs. Props 429 -> 235 draw calls;
