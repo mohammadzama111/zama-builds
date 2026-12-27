@@ -1,3 +1,7 @@
+## 0.4.55 (newest)
+- Night street lamps: colour warmed to (1.0, 0.72, 0.42) and energy 6.5 -> 9.75. Measured on the same frame: warmth (r-b) under the lamp 0.161 -> 0.293, 10.9 m away 0.042 -> 0.125, frame mean 45.76 -> 48.02.
+- APK 38,533,273 B, armeabi-v7a only, versionCode 77.
+
 ## 0.4.54 (newest)
 - City hoardings: 36 kerb-side billboards (9 x 4.4 m panel, 7 m legs) with big readable names, backlit at night.
 - Kept from 0.4.53: shop board glow (3x2 vertex-colour gradient), awning overlap proven identical.
