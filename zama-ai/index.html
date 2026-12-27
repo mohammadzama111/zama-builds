@@ -127,6 +127,19 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
 
   var state = { tab: store.get(LS.tab, "chat"), chat: store.get(LS.chat, []), busy: false, votes: store.get(LS.votes, {}) };
 
+  function md(t){
+    var h = esc(t);
+    h = h.replace(/```([\s\S]*?)```/g, function(_, c){ return '<pre style="background:var(--bg2);padding:8px;border-radius:9px;overflow:auto">' + c + "</pre>"; });
+    h = h.replace(/`([^`]+)`/g, '<code style="background:var(--bg2);padding:1px 5px;border-radius:5px">$1</code>');
+    h = h.replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>");
+    h = h.replace(/(^|\n)[-*] ([^\n]+)/g, "$1• $2");
+    return h;
+  }
+  function shortModel(m){
+    if (!m) return "";
+    var s = String(m).split("/").pop();
+    return s.replace(/[-_]/g, " ").replace(/\b\w/g, function(c){ return c.toUpperCase(); }).slice(0, 28);
+  }
   function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"})[c]; }); }
 
   /* ---------- theme ---------- */
@@ -167,8 +180,8 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
     box.innerHTML = state.chat.map(function(m, i){
       var acts = m.role === "assistant" ? '<div class="acts"><button data-copy="' + i + '">Copy</button></div>' : "";
       return '<div class="msg ' + (m.role === "user" ? "me" : "") + '">' +
-        '<div class="who">' + (m.role === "user" ? "Tum" : "Zama AI") + (m.model ? ' <span class="t">' + esc(m.model) + (m.ms ? " · " + (m.ms/1000).toFixed(1) + "s" : "") + "</span>" : "") + "</div>" +
-        '<div class="body">' + esc(m.content) + "</div>" + acts + "</div>";
+        '<div class="who">' + (m.role === "user" ? "Tum" : "Zama AI") + (m.model ? ' <span class="t">' + esc(shortModel(m.model)) + (m.ms ? " · " + (m.ms/1000).toFixed(1) + "s" : "") + "</span>" : "") + "</div>" +
+        '<div class="body">' + (m.role === "assistant" ? md(m.content) : esc(m.content)) + "</div>" + acts + "</div>";
     }).join("");
     box.querySelectorAll("[data-copy]").forEach(function(b){
       b.onclick = function(){
@@ -181,20 +194,39 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
   }
   renderChat();
 
-  function ask(messages){
+  function sleep(ms){ return new Promise(function(r){ setTimeout(r, ms); }); }
+
+  function askOnce(messages){
     var t0 = Date.now();
     return fetch(API, {
       method: "POST",
       headers: {"content-type": "application/json"},
       body: JSON.stringify({model: MODEL, messages: messages, referrer: "zama-ai"})
     }).then(function(r){
-      if (!r.ok) throw new Error("HTTP " + r.status);
+      if (!r.ok) { var e = new Error("HTTP " + r.status); e.status = r.status; throw e; }
       return r.json();
     }).then(function(d){
       var c = d && d.choices && d.choices[0] && d.choices[0].message && d.choices[0].message.content;
       if (!c) throw new Error("jawab khaali aaya");
       return {text: c.trim(), model: (d.model || MODEL), ms: Date.now() - t0};
     });
+  }
+
+  // free server kabhi busy hota hai (429/503) - do baar intezaar karke phir try
+  function ask(messages){
+    var waits = [0, 2500, 6000];
+    function attempt(i){
+      return askOnce(messages).catch(function(e){
+        var retryable = (e.status === 429 || e.status === 503 || e.status === 502 || /khaali/.test(e.message));
+        if (!retryable || i >= waits.length - 1) {
+          if (e.status === 503) e.message = "server busy (503) - thodi der baad dobara";
+          if (e.status === 429) e.message = "free limit (429) - 30-60 second baad dobara";
+          throw e;
+        }
+        return sleep(waits[i + 1]).then(function(){ return attempt(i + 1); });
+      });
+    }
+    return attempt(0);
   }
 
   function sendChat(text){
@@ -242,13 +274,21 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
   function runClassic(prompt){
     var outs = {};
     renderClassic(prompt, outs);
-    STYLES.forEach(function(s){
+    // teen saath me bhejne par free server 503 deta hai - ek ke baad ek, thode gap se
+    var i = 0;
+    function next(){
+      if (i >= STYLES.length) return;
+      var s = STYLES[i++];
       ask([{role:"system", content:s.sys}, {role:"user", content:prompt}]).then(function(o){
         outs[s.id] = o;
       }).catch(function(e){
-        outs[s.id] = {err:"fail: " + e.message};
-      }).then(function(){ renderClassic(prompt, outs); });
-    });
+        outs[s.id] = {err:"nahi chala: " + e.message};
+      }).then(function(){
+        renderClassic(prompt, outs);
+        setTimeout(next, 900);
+      });
+    }
+    next();
   }
 
   /* ---------- image ---------- */
