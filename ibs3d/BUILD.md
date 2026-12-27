@@ -1,3 +1,8 @@
+## 0.4.60 (newest)
+- Load/RAM pass, first step: the ghat road carried 2060 grass clumps (grass_large is 149 triangles each, 306k triangles of decoration). Now one clump per side. Nodes 9176 -> 7104, static memory 122.9 -> 114.6 MB, world build 1439 -> 1370 ms.
+- Measured baseline for the next steps: 1284 meshes, 492 unique materials, 7 textures (20.7 MB texture memory), 617-662 draw calls and about 1.16M primitives per frame, 158 Label3D, 9 lights.
+- APK 38,541,465 B, armeabi-v7a only, versionCode 82.
+
 ## 0.4.59 (newest)
 - Hoarding night contrast: the backlit face is now the brand colour lightened 8% (was 30%) and the name is warm cream, so the board stays lit without washing out. Text vs panel contrast 1.59 -> 2.24, panel still 2.09x brighter than the wall behind.
 - APK 38,537,369 B, armeabi-v7a only, versionCode 81.
