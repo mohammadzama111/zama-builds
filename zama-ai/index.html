@@ -76,7 +76,7 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
 
 <main>
   <section class="pane" id="pane-chat">
-    <div class="note"><b>Free, bina login, bina key.</b> Ye open free model chalata hai (Pollinations ka free tier). ChatGPT/Claude/Gemini ke paid models yahan nahi hain - unke liye paisa lagta hai.</div>
+    <div class="note"><b>Free, bina login, bina key.</b> Ye open free model chalata hai (Pollinations ka free tier). ChatGPT/Claude/Gemini ke paid models yahan nahi hain - unke liye paisa lagta hai. <b>Free model chhota hai:</b> kabhi jawab kamzor ya ulta aata hai - "Dobara" dabao, naya jawab aa jayega.</div>
     <div id="chatList"></div>
   </section>
 
@@ -181,11 +181,23 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
     var box = $("chatList");
     if (!state.chat.length){ box.innerHTML = '<p class="small">Abhi kuch nahi. Neeche likho aur bhejo.</p>'; return; }
     box.innerHTML = state.chat.map(function(m, i){
-      var acts = m.role === "assistant" ? '<div class="acts"><button data-copy="' + i + '">Copy</button></div>' : "";
+      var acts = m.role === "assistant" ? '<div class="acts"><button data-copy="' + i + '">Copy</button><button data-again-msg="' + i + '">Dobara</button></div>' : "";
       return '<div class="msg ' + (m.role === "user" ? "me" : "") + '">' +
         '<div class="who">' + (m.role === "user" ? "Tum" : "Zama AI") + (m.model ? ' <span class="t">' + esc(shortModel(m.model)) + (m.ms ? " · " + (m.ms/1000).toFixed(1) + "s" : "") + "</span>" : "") + "</div>" +
         '<div class="body">' + (m.role === "assistant" ? md(m.content) : esc(m.content)) + "</div>" + acts + "</div>";
     }).join("");
+    box.querySelectorAll("[data-again-msg]").forEach(function(b){
+      b.onclick = function(){
+        var i = +b.getAttribute("data-again-msg");
+        var q = null;
+        for (var k = i - 1; k >= 0; k--){ if (state.chat[k] && state.chat[k].role === "user"){ q = state.chat[k].content; break; } }
+        if (!q) return;
+        state.chat.splice(i, 1);
+        store.set(LS.chat, state.chat);
+        renderChat();
+        queueSend(q);
+      };
+    });
     box.querySelectorAll("[data-copy]").forEach(function(b){
       b.onclick = function(){
         var i = +b.getAttribute("data-copy");
