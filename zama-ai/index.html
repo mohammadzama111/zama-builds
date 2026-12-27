@@ -219,11 +219,9 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
     }, wait);
   }
 
-  function msgsWithLang(messages){
-    var hasSys = messages.some(function(m){ return m.role === "system"; });
-    if (hasSys) return messages;
-    return [{role:"system", content:"Reply in Roman Hindi (Latin letters, never Devanagari) unless the user asks for another language."}].concat(messages);
-  }
+  // system prompt bina: model apne aap Roman Hindi me jawab deta hai, aur bina prompt
+  // jawab seedha aata hai (prompt lagane par model shayari/motivational lines likhne lagta tha)
+  function msgsWithLang(messages){ return messages; }
 
   function askOnce(messages){
     var t0 = Date.now();
@@ -302,9 +300,9 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
 
   /* ---------- classic ---------- */
   var STYLES = [
-    {id:"short", name:"Seedha jawab (3 line)", sys:"Answer in Roman Hindi (Latin letters, never Devanagari) in at most 3 lines. No preamble, no example, no closing. Just the answer."},
-    {id:"teach", name:"Example ke saath", sys:"Explain in Roman Hindi (Latin letters, never Devanagari) like a patient teacher. Start with one everyday simple example (roza-marra ki zindagi se), then why it matters. 120 words max. No numbered list."},
-    {id:"steps", name:"Step-by-step (numbered)", sys:"Give only numbered steps in Roman Hindi (Latin letters, never Devanagari). Each step one line, one concrete action. No intro, no example, no closing paragraph."}
+    {id:"short", name:"Seedha jawab (3 line)", sys:"Answer the question directly and factually, in Roman Hindi (Latin letters). At most 3 lines. No preamble, no example, no closing. Never write poetry, shayari or motivational lines."},
+    {id:"teach", name:"Example ke saath", sys:"Explain the answer like a patient teacher, in Roman Hindi (Latin letters). Start with one everyday simple example, then why it matters. 120 words max. No numbered list. Never write poetry, shayari or motivational lines."},
+    {id:"steps", name:"Step-by-step (numbered)", sys:"Give only numbered steps in Roman Hindi (Latin letters). Each step one line, one concrete action. No intro, no example, no closing paragraph. Never write poetry, shayari or motivational lines."}
   ];
   function renderClassic(prompt, outs){
     var box = $("classicCards");
