@@ -1,3 +1,7 @@
+## 0.4.41 (newest)
+- versionCode 63, armeabi-v7a, 38,512,793 bytes
+- shop pass 4: concrete slab joints on every footpath (geometry, every 1.9 m both ways, reads at 8 m), awnings rebuilt as a real slab with 6 cm front thickness, side faces, striped valance and hanging cloth, stronger two-tone stripes, parked bikes rebuilt with a frame triangle, filled engine block, seat above the tank and a raked fork (one or two per shop, not a kerb full of planks), baked soft shade under each awning on the footpath, shadow bias experiment reverted (no facade acne)
+
 ## 0.4.40 (newest)
 - versionCode 62, armeabi-v7a, 38,504,212 bytes
 - shop pass 3: pavement repeat 5.5 m with per-block random UV offset + mirrored repeat + anisotropic filtering (checkerboard gone, grain crisp), blocking bus shelter moved to the far pavement edge, market stalls off, parked bikes rebuilt with eight-sided wheels and a side-stand lean (no more crates), awning stripes and hem, rolling shutters re-ribbed horizontally so a steel shop never reads as glass, night-light pool capped at 4-5 by quality preset, headless regression runner fixed (40 checks)
