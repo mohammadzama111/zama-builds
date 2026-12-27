@@ -1,3 +1,7 @@
+## 0.4.57 (newest)
+- Hoardings rebuilt to the parent's three notes: 3 m legs with the panel bottom at 3 m (eye height), a brand colour block with the name filling about 65% of the panel width plus a tagline under it, and a real backlit face (own emissive quad) with a soft warm spill on the wall behind.
+- APK 38,537,369 B, armeabi-v7a only, versionCode 79.
+
 ## 0.4.56 (newest)
 - Night lamp pool decals switched on: soft radial fade, warm (1.0, 0.72, 0.42), additive, no hard edge. Same frame with and without: point under the lamp 1.365 -> 2.158 while the frame average stayed 61.18 -> 61.54, so the same light is redistributed into pools instead of washing the road.
 - Lamp energy 9.75 -> 8.0 because the decal now carries the pool.
