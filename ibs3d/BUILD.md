@@ -1,3 +1,14 @@
+## 0.4.47 (newest)
+versionCode 69 - armv7 only - 38,525,081 bytes
+sha256 31f7ede978b97ed06ef695ee722b0ec0f75d35d28d4daf158b5fd214ee0e1579
+- shadows are shade, not holes: sky fill 0.18 -> 0.26 and shadow opacity 0.82 -> 0.76, so a shadow
+  carries the sky's blue instead of going black
+- night: ambient 0.11 -> 0.19 (the city was a black hole between lamps)
+- shop boards are backlit at night: a thin unshaded quad in front of each painted board, hidden in
+  daylight and switched on with the night kit. No extra light in the scene, so the 4-5 light cap is
+  untouched.
+- no change to vehicles, highway
+
 ## 0.4.46 (newest)
 versionCode 68 - armv7 only - 38,520,985 bytes
 sha256 7c8b164d61b7424d8c7db529c296873838a858864e9311d2ab0c33ff05f533f6
