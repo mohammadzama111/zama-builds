@@ -1,3 +1,14 @@
+## 0.4.44 (newest)
+versionCode 66 - armv7 only - 38,520,985 bytes
+sha256 5dbf1cb42cc73f8097220d607381a437b9853d854beaa01f176b2f3c9613d3cb
+- white "tray" ledges on the buildings: measured, they belong to the building model, not to my
+  detail mesh. Covered now by a concrete band at 0.54 of the building height and a parapet that
+  starts 0.45 m below the roof line.
+- awning underside was still 207,233,238 on the light stripe (canvas colour at 0.62). Underside is
+  now one flat dark canvas tone; awning depth 1.8 m -> 1.35 m so it does not hang far over the walk.
+- sacks rebuilt as bulging bags with a tied neck instead of boxes.
+- no change to vehicles, highway or night lighting
+
 ## 0.4.43 (newest)
 versionCode 65 - armv7 only - 38,520,985 bytes
 sha256 feb91bda52aaf2c2dad0eaa8627cf8306dbca7011d48911bb2a3ec1e8c3cc12b
