@@ -1,3 +1,14 @@
+## 0.4.64 (newest)
+
+- versionCode 86, armeabi-v7a only, 38,583,167 B, sha256 19a851c796bfc5515bf6287b6ebf8bb8fe7c4aa19cc2dd62ea50f6352c41301b
+- world_builder.gdc 146,188 B md5 480ec924484c2108378c7c3fdf73c2e3; bike_model.gdc 34,729 B md5 fd5751755e23b270027f5e9a7faa0233
+- 66 tests pass (godot --headless scenes/tests.tscn)
+- HUD: safe-area layout. Every button placed from the screen's usable rect and from its neighbour's size, 40 px clear of the edges (was 12). Fixed the overlaps the phone recording showed: GAS over pause (3 px), N2O over RST on 19-20:9 screens. Money label has its own top-right corner, the button column starts below it. Objective pill no longer reserves a second line when there is no timer.
+- Rider: the glb's baked T-pose mannequin is hidden and both bike paths now build one posed rider (torso with waist/chest taper, helmet with chin bar + visor + spoiler, hands on the grips, knees out past the tank, boots on the pegs).
+- Ground: the block-wide grey pavement slab with a joint grid is gone; pavement is now 4.6 m strips along the block edge with the joints only inside the strips and a separate kerb.
+- Clouds: isotropic texture, two crossed quads per cloud, moved out to 620-1450 m and 180-300 m high.
+- Not tested on a phone. All numbers are from the llvmpipe desktop render.
+
 ## 0.4.63 (newest)
 - versionCode 85, armeabi-v7a only, 38,557,849 B
 - sha256 eedf46ad58067506bafa1204a9ae3926508d379669dfc82f1ddd16a04e50ac8a
