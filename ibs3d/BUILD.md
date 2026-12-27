@@ -1,3 +1,16 @@
+## 0.4.48 (newest)
+
+versionCode 70 | armv7 only | 38,525,081 bytes | sha256 3f2f56a598d71107e7fdd7dbbd0f374c068157352f15ee7f5972c84e27dbd55a
+world_builder.gdc 121,432 B md5 41f7ca340b98db528eaf3c8db8570459
+
+- Night lighting root cause: the gl_compatibility renderer was forced to VERTEX shading, so per-pixel
+  OmniLight pools barely registered and the whole city read black at night. `rendering/shading/overrides/force_vertex_shading=false`.
+- Street lamps: one lamp per block left the kerbs 120 m apart, so the nearest lamp to the spawn was 113 m
+  away and the street-light pool never had a lamp near the bike. Lamps now stand every ~30 m on both kerbs
+  of every block, batched into two meshes (poles + emissive heads), so density costs 2 draw calls.
+- Street-light energy 4.2 -> 6.5, range 21 -> 25: the pool on the tarmac is now visible.
+- Painted pool discs softened (r 4.6 -> 3.8, alpha 0.20 -> 0.15) now that real lights do the work.
+
 ## 0.4.47 (newest)
 versionCode 69 - armv7 only - 38,525,081 bytes
 sha256 31f7ede978b97ed06ef695ee722b0ec0f75d35d28d4daf158b5fd214ee0e1579
