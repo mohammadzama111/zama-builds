@@ -1,3 +1,15 @@
+## 0.4.53 (newest)
+
+versionCode 75 | armv7 only | 38,529,177 bytes | sha256 0cb065643c364b78c0323b6bf401edf6fd9e2cf0b356bb6e73d5c5b34ae62542
+world_builder.gdc 121,806 B md5 513250704b332360631a241f11d849b1
+
+- Shop board glow is no longer one flat panel: three columns by two rows of quads with vertex colour give the
+  ends a little darker, the middle warmer and the bottom edge dimmer (about 5-7%). Measured on the close camera:
+  left edge 222,174,144 vs centre 233,187,158.
+- Awning overlap checked: the same close-up with CityAwnings + CityAwningShade hidden is byte-identical on the
+  board (232,186,155 both ways), so the board does not render over the awning - they are separate and the awning
+  is below it. Only the wall under the board changes when the awning is hidden.
+
 ## 0.4.52 (newest)
 
 versionCode 74 | armv7 only | 38,525,081 bytes | sha256 358f6273dc57f88f6e5a22985eef58401edfda6c3f788fb836d684815f3e0e36
