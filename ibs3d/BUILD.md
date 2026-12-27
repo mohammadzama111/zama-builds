@@ -1,3 +1,13 @@
+## 0.4.63 (newest)
+- versionCode 85, armeabi-v7a only, 38,557,849 B
+- sha256 eedf46ad58067506bafa1204a9ae3926508d379669dfc82f1ddd16a04e50ac8a
+- world_builder.gdc 139,604 B md5 336bac9af30f6f1b518fb724b5ba38d8
+- bus/truck side: 6 real windows per side with pillars, windscreen, rear window, kerb door; truck cargo ribs
+- village: 21 crop plots (soil + meds + crop rows) on 3 rings, mud walls, 14 cattle
+- clouds: 20 noise-textured quads, unshaded, 60-130 m up
+- 42 automated tests pass
+- not sent to the user
+
 ## 0.4.62 (newest)
 
 - Ghat / pahad ab asli rang dikhata hai. Do bug the: (1) terrain ke saare triangle ke normals NEECHE ki taraf the, isliye pahad suraj ki roshni hi nahi le raha tha - sirf ambient, isliye rang ka koi asar nahi dikhta tha aur slope flat grey lagta tha. Winding theek ki, normals upar, smooth normals. (2) fog density 0.0014 ghat ko 35-75% dhul deti thi; ab 0.0004 (High) - poore world me fog kam kiya (Low 0.0026->0.0008, Med 0.0019->0.0006, High 0.0014->0.0004, Ultra 0.0011->0.0003).
