@@ -1,4 +1,23 @@
-## 0.4.71 (newest)
+## 0.4.72 (newest)
+- STEP A of the graphics plan, part 1: props batching. Static props used to make one batch per
+  (mesh + material object), and the kit builds a fresh material per instance, so the map carried 429
+  prop draw calls for 1,003 objects. Batches are now keyed on the mesh plus a material signature
+  (texture, colour, metallic, roughness, emission), so identical-looking props share one batch.
+  Props category: 429 -> 235 draw calls.
+- STEP A part 2: vegetation distance culling. Grass, plants and trees are 41% of the world's
+  triangles and a clump is a couple of pixels past 60 m. Their batches are split into 60 m cells,
+  each with its own visibility range (70 m + 15 m fade), so far cells stop being drawn. Geometry is
+  untouched - only what is off screen is skipped.
+- Whole frame: 783 -> 667 draw calls (-15%), 1,320,507 -> 759,661 primitives (-42%).
+- versionCode 94, armeabi-v7a only, 35,511,679 B, sha256 33cc28ab86a6daf1453605d3b60b88d3df963f89703eb6a811804e9e71caa279
+- gdc: world_builder 147,822 9fe4d9e5..., instance_batcher 5,475 ed3f1c21..., world 14,213
+  2efede52... (traffic_vehicle unchanged at 13,374 77c7fee4... - not touched this round)
+- KNOWN LIMIT: the world frame is not reproducible. Two renders of IDENTICAL code differ by 15.7%
+  of the frame (city layout, props and clouds are randomised), so a pixel A/B of a world frame cannot
+  prove "no visual change" until the world build itself is seeded. The props change is verified by
+  construction (same mesh, same material object, same transforms; only the grouping changed).
+
+## 0.4.71
 - Traffic geometry cut: the car's shading grid was far too dense for a vehicle seen at 8 m. One car
   went from 28,392 to 10,632 vertices (bumpers 3,552 -> 480, body 22,272 -> 7,584); the silhouette,
   the chamfer edge and the round arches are untouched, only the interior grid is lighter.
