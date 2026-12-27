@@ -1,3 +1,7 @@
+## 0.4.61 (newest)
+- Static prop batching: 999 prop part meshes merged into 371 MultiMeshes (keyed by source mesh path, skipping anything under a scripted node so traffic and the bike keep their own nodes). MeshInstance3D 1284 -> 285, nodes 7108 -> 6496, draw calls 638 -> 519.
+- APK 38,545,561 B, armeabi-v7a only, versionCode 83.
+
 ## 0.4.60 (newest)
 - Load/RAM pass, first step: the ghat road carried 2060 grass clumps (grass_large is 149 triangles each, 306k triangles of decoration). Now one clump per side. Nodes 9176 -> 7104, static memory 122.9 -> 114.6 MB, world build 1439 -> 1370 ms.
 - Measured baseline for the next steps: 1284 meshes, 492 unique materials, 7 textures (20.7 MB texture memory), 617-662 draw calls and about 1.16M primitives per frame, 158 Label3D, 9 lights.
