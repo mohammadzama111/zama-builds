@@ -1,4 +1,20 @@
-## 0.4.69 (newest)
+## 0.4.70 (newest)
+- FIXED: traffic cars changed colour every time they were recycled, and every recycle stacked 7 more
+  MeshInstance3D on the car and never removed the old ones. setup() now rebuilds the meshes only when
+  the kind changes; a car keeps its paint for its whole life. Measured: 20 recycles -> same paint,
+  mesh count unchanged (7 for a car, 5 for truck/bus/auto/bike); live world 273 meshes at t=0 and 273
+  after 180 s of riding (was growing without limit).
+- Palette widened: car 6 -> 14 colours, truck/bus 3 -> 6, auto/bike 2 -> 4, and the manager hands each
+  vehicle a colour nobody else on the road is wearing. Pedestrians get 8 paints instead of one.
+- FIXED: traffic lights never changed. InstanceBatcher.flush() batches and frees every unnamed mesh
+  under the world root, and the two lamp meshes were being swept up (their dict refs came back freed:
+  6 errors in a 60 s sim, and both lamps stayed lit). Lamps now have unique names, stay live, and the
+  phase really switches: two states seen, red/green alternating, 0 invalid refs.
+- versionCode 92, armeabi-v7a only, 35,492,364 B, sha256 04863e4e15860a3865676f8cfec4db81b46ad8aaf24770d67b40c3c6cbade580
+- gdc: traffic_vehicle 13,368 9e745cd6..., traffic_manager 11,431 44cdc693..., world_builder 145,720
+  68784409... (mesh_builder unchanged at 13,486 db432f19... - that file was not touched)
+
+## 0.4.69
 - Car profile, final geometry round: windscreen raked back (roof's front edge 25 cm behind the cabin base) and rear glass leaning 7 cm forward; both glass panes sit on the raked faces, and the side panes were re-cut so they stay inside the new A- and C-pillars.
 - Shoulder crease: a 1.5 cm ridge along the beltline down both flanks.
 - Bumpers now a fixed charcoal (#34373d) instead of a darkened random body colour, so every car's bumpers read the same.
