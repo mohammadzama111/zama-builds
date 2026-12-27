@@ -219,12 +219,18 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
     }, wait);
   }
 
+  function msgsWithLang(messages){
+    var hasSys = messages.some(function(m){ return m.role === "system"; });
+    if (hasSys) return messages;
+    return [{role:"system", content:"Reply in Roman Hindi (Latin letters, never Devanagari) unless the user asks for another language."}].concat(messages);
+  }
+
   function askOnce(messages){
     var t0 = Date.now();
     return fetch(API, {
       method: "POST",
       headers: {"content-type": "application/json"},
-      body: JSON.stringify({model: MODEL, messages: messages, referrer: "zama-ai"})
+      body: JSON.stringify({model: MODEL, messages: msgsWithLang(messages), referrer: "zama-ai"})
     }).then(function(r){
       if (!r.ok) {
         var e = new Error("HTTP " + r.status);
@@ -284,9 +290,9 @@ textarea{flex:1;min-height:46px;max-height:120px;resize:none;background:var(--ca
 
   /* ---------- classic ---------- */
   var STYLES = [
-    {id:"short", name:"Seedha jawab (3 line)", sys:"Answer in Roman Hindi in at most 3 lines. No preamble, no example, no closing. Just the answer."},
-    {id:"teach", name:"Example ke saath", sys:"Explain in Roman Hindi like a patient teacher. Start with one everyday simple example (roza-marra ki zindagi se), then why it matters. 120 words max. No numbered list."},
-    {id:"steps", name:"Step-by-step (numbered)", sys:"Give only numbered steps in Roman Hindi. Each step one line, one concrete action. No intro, no example, no closing paragraph."}
+    {id:"short", name:"Seedha jawab (3 line)", sys:"Answer in Roman Hindi (Latin letters, never Devanagari) in at most 3 lines. No preamble, no example, no closing. Just the answer."},
+    {id:"teach", name:"Example ke saath", sys:"Explain in Roman Hindi (Latin letters, never Devanagari) like a patient teacher. Start with one everyday simple example (roza-marra ki zindagi se), then why it matters. 120 words max. No numbered list."},
+    {id:"steps", name:"Step-by-step (numbered)", sys:"Give only numbered steps in Roman Hindi (Latin letters, never Devanagari). Each step one line, one concrete action. No intro, no example, no closing paragraph."}
   ];
   function renderClassic(prompt, outs){
     var box = $("classicCards");
