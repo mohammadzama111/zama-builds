@@ -1,3 +1,14 @@
+## 0.4.43 (newest)
+versionCode 65 - armv7 only - 38,520,985 bytes
+sha256 feb91bda52aaf2c2dad0eaa8627cf8306dbca7011d48911bb2a3ec1e8c3cc12b
+- building depth from geometry, not texture: roof parapet on all four edges, cornice over the
+  shop board, floor bands at every storey, balcony / AC unit / jali per building, rooftop water
+  tank, TV antenna and stair head
+- shop goods on the footpath against the wall: crates, sacks, LPG cylinders, paint tins, a bundle
+  of steel rods leaning on the wall, and a hand cart (thela) with produce
+- awning underside darkened so the canopy has real depth instead of a white bedsheet
+- no change to vehicles, highway or night lighting
+
 ## 0.4.42 (newest)
 - versionCode 64, armeabi-v7a, 38,512,793 bytes
 - moire fix: building facade textures rebuilt at 256 px instead of 64 px (mipmaps + anisotropic), so the window sills and floor bands stop shimmering into a zigzag at distance; footpath aggregate dots lowered in contrast and count (joints untouched); awning width halved so each awning stays inside its own shop front instead of running together into one canopy; night facades no longer double-draw lit windows
