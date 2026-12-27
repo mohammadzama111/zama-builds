@@ -1,3 +1,14 @@
+## 0.4.45 (newest)
+versionCode 67 - armv7 only - 38,520,985 bytes
+sha256 cbae6c28ca55c5a2f6c198714439ae43a789d93fa654edfd5d2962f88d3e1896
+- ROOT CAUSE of the white floor trays: they were painted into the generated facade texture
+  (a #efe9dd 4 px sill under all 24 windows of the tile), not modelled. Sills are now concrete
+  grey with a 2 px shadow line under them. White pixels in the building columns 46 -> 3.
+- shop frame/lintel #efe9db -> #a9a396 (it sampled 255,255,255 above the shutter)
+- concrete parapet/cornice/stair head darkened (#cdc6b8 -> #a49d8e, #a29a8b -> #837c6e)
+- cornice overhang foot+0.6 -> foot+0.26 so it stops hanging past a block corner as a bright slab
+- no change to vehicles, highway or night lighting
+
 ## 0.4.44 (newest)
 versionCode 66 - armv7 only - 38,520,985 bytes
 sha256 5dbf1cb42cc73f8097220d607381a437b9853d854beaa01f176b2f3c9613d3cb
