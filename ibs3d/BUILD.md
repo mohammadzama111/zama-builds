@@ -1,3 +1,14 @@
+## 0.4.49 (newest)
+
+versionCode 71 | armv7 only | 38,525,081 bytes | sha256 89b38ae8b79f3e2f80545ebc7ffe6643ba67cfa0d062277c11cf39fc68b43373
+world_builder.gdc 121,207 B md5 a654b26b23b74e0ea63f681b1b549f87
+
+- The "hard white trapezoid on the road" was NOT the headlight: hiding the bike left it byte-identical and
+  switching the spot light off changed nothing there. It is the centre-line lane DASH, lit by the street lamp.
+- Road paint is now a dirtier off-white (#e6e6dd -> #c4c4b8) and its emission is off at night, so a dash in
+  front of the camera no longer reads as a glowing shape. Night dash pixel 178,168,160 -> 126,117,107;
+  day paint still bright (242,255,254). Road brightness unchanged (35,37,46).
+
 ## 0.4.48 (newest)
 
 versionCode 70 | armv7 only | 38,525,081 bytes | sha256 3f2f56a598d71107e7fdd7dbbd0f374c068157352f15ee7f5972c84e27dbd55a
