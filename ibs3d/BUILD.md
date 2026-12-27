@@ -1,4 +1,11 @@
-## 0.4.67 (newest)
+## 0.4.68 (newest)
+- Traffic car: 15 cm chamfer on the body's vertical corners (12 cm on the cabin), vertex-colour edge shading (faces darken into their edges instead of one flat tone), and the rear panel no longer shares a plane with the body's rear face - that coplanarity was fighting across the whole back of the car.
+- Taillights 3 cm proud of the rear panel; boot/bonnet start 2 cm inside the body; boot deck and the lower rear segment stop short of the rear panel so no two boxes overlap face-to-face.
+- versionCode 90, armeabi-v7a only, 35,481,923 B, signed v2 + v3 with the same debug key as 0.4.64.
+- Still boxy: the roof is as wide as the beltline and the wheels still hang under the body. Next: roof taper, real wheel arches, rear bumper, tailgate seam, roof rails.
+- 66 tests pass. Not tested on a phone.
+
+## 0.4.67
 - Same game code as 0.4.66: MeshBuilder.box() winding fixed (every box was drawn inside-out), car cabin clean, taillights back, rear panel step gone.
 - Built with the gradle pipeline: v1 + v2 signing (META-INF/CERT.SF + CERT.RSA), armeabi-v7a only, versionCode 89, 35,448,347 B, signed v2 + v3 (same profile as 0.4.64).
 - vs 0.4.64/0.4.65 packaging: single classes.dex instead of 13 (AGP 8 native multidex), engine .so 67,388,228 B instead of 73,542,396 (the template's lib is already stripped; 0.4.64 shipped it unstripped - same 4.8.stable.official engine either way).
