@@ -1,3 +1,18 @@
+## 0.4.46 (newest)
+versionCode 68 - armv7 only - 38,520,985 bytes
+sha256 7c8b164d61b7424d8c7db529c296873838a858864e9311d2ab0c33ff05f533f6
+- buildings now CAST SHADOWS without paying for it: each building drops a 12-triangle box that
+  renders only into the shadow map (SHADOW_CASTING_SETTING_SHADOWS_ONLY). The batched building
+  MultiMesh still does not cast, so the colour pass cost is unchanged. At 16:00 the pavement in
+  front of the shops is now in shadow instead of flat lit.
+- shutter is dull blue-grey with a top-to-bottom gradient instead of one bright #8d9498 panel
+  (sampled 135,161,187 -> 76,97,120)
+- awning end caps closed and the valance back face is dark, so the canvas no longer ends in mid air
+  with a white sliver in front of it
+- the thela's wheels were the black blob: 0.68 m wheels 1.04 m apart, now 0.56 m, tucked under the
+  deck, with an axle
+- no change to vehicles, highway or night lighting
+
 ## 0.4.45 (newest)
 versionCode 67 - armv7 only - 38,520,985 bytes
 sha256 cbae6c28ca55c5a2f6c198714439ae43a789d93fa654edfd5d2962f88d3e1896
