@@ -1,3 +1,7 @@
+## 0.4.42 (newest)
+- versionCode 64, armeabi-v7a, 38,512,793 bytes
+- moire fix: building facade textures rebuilt at 256 px instead of 64 px (mipmaps + anisotropic), so the window sills and floor bands stop shimmering into a zigzag at distance; footpath aggregate dots lowered in contrast and count (joints untouched); awning width halved so each awning stays inside its own shop front instead of running together into one canopy; night facades no longer double-draw lit windows
+
 ## 0.4.41 (newest)
 - versionCode 63, armeabi-v7a, 38,512,793 bytes
 - shop pass 4: concrete slab joints on every footpath (geometry, every 1.9 m both ways, reads at 8 m), awnings rebuilt as a real slab with 6 cm front thickness, side faces, striped valance and hanging cloth, stronger two-tone stripes, parked bikes rebuilt with a frame triangle, filled engine block, seat above the tank and a raked fork (one or two per shop, not a kerb full of planks), baked soft shade under each awning on the footpath, shadow bias experiment reverted (no facade acne)
