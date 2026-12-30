@@ -955,3 +955,12 @@ Test build, not a release. Install and report whether it runs.
   export filter). Only world, garage, boot and main_menu scenes are packaged.
 - versionCode 98 (97 was built but never shipped), versionName 0.4.75, package
   com.zamastudio.indianbikesimulator3d, armv7 only, signed v2+v3.
+
+## 0.4.80 (vc103) - 30 Dec 2026
+- APK: `ibs3d-0.4.80-vc103-armv7.apk`, 35871332 B, sha256 c0cfe2b5dafcaf6996192df0e68419d621b5deb732c2e41574b7359a5bd1a389
+- Far mountain: the haze over the ridge used to saturate to one flat colour, so the mountain read as
+  a grey slab. It now keeps 40% of its own albedo and grades by height (base 0.72x, crest 1.12x).
+- Far mountain: the mesh ended on a vertical wall at both x ends, which is why the ridge looked cut
+  off. Both ends now taper into the ground over 170 m.
+- versionCode 103, versionName 0.4.80, armv7 only, signed.
+- Not tested on a phone yet.
