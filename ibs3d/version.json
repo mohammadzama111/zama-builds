@@ -1,13 +1,13 @@
 {
   "app": "ibs3d",
   "name": "Indian Bike Simulator 3D",
-  "version": "0.4.80",
-  "versionCode": 103,
+  "version": "0.4.81",
+  "versionCode": 104,
   "abi": "armeabi-v7a",
   "minAndroid": "5.0",
-  "size": 35871332,
-  "sha256": "c0cfe2b5dafcaf6996192df0e68419d621b5deb732c2e41574b7359a5bd1a389",
-  "file": "ibs3d-0.4.80-vc103-armv7.apk",
-  "builtAt": "2026-12-30T15:42:00Z",
+  "size": 35916388,
+  "sha256": "d1c9936ef34de6656ae40202fa6f3f7c2a826f88fdcba8fa3cb487d5e867e1e6",
+  "file": "ibs3d-0.4.81-vc104-armv7.apk",
+  "builtAt": "2027-01-02T04:45:00Z",
   "note": "armv7 only, template export; not yet tested on the phone"
 }

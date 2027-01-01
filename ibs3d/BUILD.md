@@ -964,3 +964,18 @@ Test build, not a release. Install and report whether it runs.
   off. Both ends now taper into the ground over 170 m.
 - versionCode 103, versionName 0.4.80, armv7 only, signed.
 - Not tested on a phone yet.
+
+## 0.4.81 (vc104) - 2 Jan 2027
+- APK: `ibs3d-0.4.81-vc104-armv7.apk`, 35916388 B, sha256 d1c9936ef34de6656ae40202fa6f3f7c2a826f88fdcba8fa3cb487d5e867e1e6
+- Shopfront rule is now general: every building face whose normal points at a road gets a front
+  (front width taken from the scaled AABB, not the min-ratio foot). Build log asserts it:
+  SHOPFRONT buildings=108 fronts=432 expected=432 missing=0.
+- Shutters now sit proud of the wall (5.5 cm outward sign error fixed) - reads as a shopfront at 45 m.
+- Road patches: raised to y 0.095 (they were under the asphalt) and re-toned light-only (1.0-1.6),
+  so the tone delta is visible instead of a black-on-black no-op.
+- Shoulder asphalt ribbon now starts at the kerb (+0.12) instead of covering the left footpath
+  paving; the footpath paving, kerb and nali are visible from a rider's angle.
+- Also in this build from earlier tonight: window trim + plinth, thicker poles with texture,
+  corner shops, concrete footpath with 6 px joints, asphalt shader, shadows A/B fix.
+- versionCode 104, versionName 0.4.81, armv7 only, signed.
+- Not tested on a phone yet.
