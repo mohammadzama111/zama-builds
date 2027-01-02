@@ -992,3 +992,15 @@ Test build, not a release. Install and report whether it runs.
   ended in mid air with no pole under it.
 - versionCode 105, versionName 0.4.82, armv7 only, signed.
 - Not tested on a phone yet.
+
+## 0.4.83 (vc106) - 2 Jan 2027
+- APK: `ibs3d-0.4.83-vc106-armv7.apk`, 35924656 B, sha256 32b3229f3c35128326bcf19006bf5de546a399a909c999e79a47370dbf7f3c79
+- FPS overlay: big readout on the title screen with a Low/Medium/High switch, and a small in-game
+  counter in the corner (FPS + preset name, Settings toggle). The phone is the only place "smooth"
+  can be measured, so the number has to be readable while riding.
+- Default preset is Medium (3 GB armv7 phone); High is the player's choice.
+- Day sky: horizon haze plus soft clouds on a world-XZ noise shader (3 unrolled octaves, no loop,
+  no texture fetch, 1 draw call; IBS_NOCLOUDS=1 removes it).
+- One version number on screen (project version 0.4.83).
+- versionCode 106, versionName 0.4.83, armv7 only, signed.
+- Not tested on a phone yet.
