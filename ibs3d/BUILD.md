@@ -979,3 +979,16 @@ Test build, not a release. Install and report whether it runs.
   corner shops, concrete footpath with 6 px joints, asphalt shader, shadows A/B fix.
 - versionCode 104, versionName 0.4.81, armv7 only, signed.
 - Not tested on a phone yet.
+
+## 0.4.82 (vc105) - 2 Jan 2027
+- APK: `ibs3d-0.4.82-vc105-armv7.apk`, 35920484 B, sha256 585e4d91d3a99ffa2618983d85cf8de477f3ea551209120d411d849ef6e12952
+- Traffic is batched: every (kind, part) is one MultiMeshInstance3D instead of one MeshInstance3D
+  per part per vehicle. Draw calls at the CAP camera 590 -> 527, traffic's own share 91 -> 28.
+  Same meshes, same materials, same paint per car (Body paint moved to per-instance colour).
+  A/B on one camera with a fixed traffic seed: 207 of 504,000 pixels differ, cars in the same
+  places with the same colours. Cost: MultiMesh draws all instances regardless of per-vehicle
+  frustum culling, so primitives at the street camera rise about 95k (CAP +892).
+- Wires: every run of poles now gets a terminal pole at its last point; before, the final span
+  ended in mid air with no pole under it.
+- versionCode 105, versionName 0.4.82, armv7 only, signed.
+- Not tested on a phone yet.
