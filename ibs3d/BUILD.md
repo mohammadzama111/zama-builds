@@ -1004,3 +1004,12 @@ Test build, not a release. Install and report whether it runs.
 - One version number on screen (project version 0.4.83).
 - versionCode 106, versionName 0.4.83, armv7 only, signed.
 - Not tested on a phone yet.
+
+## 0.4.84 (vc107) - 2 Jan 2027
+- APK: `ibs3d-0.4.84-vc107-armv7.apk`, 35924656 B, sha256 9e122773a0e041170a55505818d66c3c9fb2e6e713bc56f3154215250aab6a63
+- FPS badge readability only. The in-game counter was drawn with the dim label style straight on the
+  scene and could not be read over a dark building, and its plate sat behind the CAM/LIGHT buttons.
+  It now has its own rounded dark plate (alpha 0.75), pure white text with an outline, and sits clear
+  of the round buttons. Verified on a gameplay frame at 640x400, judged at 100%.
+- versionCode 107, versionName 0.4.84, armv7 only, signed.
+- Not tested on a phone yet.
